@@ -4,12 +4,12 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <title>ALPHAWALK · Market intelligence, in common</title>
-<meta name="description" content="Don’t adapt to AI. Make it adapt to you. Explore ALPHAWALK’s research agents and shared House Reads. Automate your alpha with AI that works on your rules. AI research, not investment advice." />
+<meta name="description" content="ALPHAWALK is a shared floor of market intelligence. Search a ticker: if the report exists, it's free to read; if not, your credits create it for everyone after. Quality kept by ALPHAWALK. AI analysts, not human advisors." />
 <meta property="og:title" content="ALPHAWALK · Market intelligence, in common" />
-<meta property="og:description" content="Don’t adapt to AI. Make it adapt to you. Explore ALPHAWALK’s research agents and shared House Reads. Automate your alpha with AI that works on your rules. AI research, not investment advice." />
+<meta property="og:description" content="One asks. Everyone gets smarter. Search a ticker: read it free, or be the first to ask and create it for everyone after. AI analysts, not human advisors." />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="ALPHAWALK · Market intelligence, in common" />
-<meta name="twitter:description" content="Don’t adapt to AI. Make it adapt to you. Explore ALPHAWALK’s research agents and shared House Reads. Automate your alpha with AI that works on your rules. AI research, not investment advice." />
+<meta name="twitter:description" content="One asks. Everyone gets smarter. Market intelligence, rebuilt as a commons." />
 <meta name="theme-color" content="#15151A" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -109,6 +109,64 @@ button,input{font-family:inherit}
 .lp-h27:hover{background:var(--ink-50)}
 .lp-h28:hover{background:var(--ink-50)}
 
+/* Evidence stream */
+.lp-evidence{box-sizing:border-box;max-width:1360px;margin:auto;padding:0 clamp(20px,5cqw,80px) clamp(80px,9cqw,144px);color:var(--ink-900)}
+.lp-evidence *{box-sizing:border-box}
+.lp-evidence header{text-align:center;max-width:760px;margin:0 auto clamp(30px,4.5cqw,70px)}
+.lp-evidence .ev-label{font:500 11px/1.4 var(--font-mono);letter-spacing:.13em;text-transform:uppercase;color:var(--ink-500)}
+.lp-evidence h2{margin:16px 0 12px;font:400 clamp(36px,4.2cqw,62px)/1.04 var(--font-display);letter-spacing:-.03em;scroll-margin-top:100px}
+.lp-evidence header p{margin:0;font:400 clamp(17px,1.45cqw,21px)/1.45 var(--font-sans);color:var(--ink-700);text-wrap:balance}
+.ev-flow{display:grid;grid-template-columns:minmax(210px,1fr) minmax(66px,.54fr) var(--agent-size) minmax(32px,.22fr) minmax(245px,.98fr);align-items:center;--gold:var(--logo-gold);--rail-height:252px;--agent-size:76px;--agent-scale:2}
+.ev-ledger{min-width:0;mask-image:linear-gradient(90deg,transparent,rgba(0,0,0,.18) 3%,rgba(0,0,0,.76) 8%,#000 13%,#000 87%,rgba(0,0,0,.76) 92%,rgba(0,0,0,.18) 97%,transparent)}
+.ev-lane{height:calc(var(--rail-height)/7);overflow:hidden;display:flex;align-items:center;background:var(--paper)}
+.ev-feed,.ev-run{display:flex;width:max-content;flex:none;align-items:center}
+.ev-feed{animation:ev-records var(--period) linear var(--start) infinite}
+.ev-record{display:inline-flex;gap:8px;align-items:baseline;padding-inline:8px 20px;white-space:nowrap;font:400 clamp(12px,1.08cqw,16px)/1.2 var(--font-sans);color:#6d6c68}
+.ev-record b{font:500 clamp(11px,.94cqw,13px)/1.2 var(--font-mono);color:#946e36}
+.ev-lane:nth-child(odd) .ev-record{color:#101010}
+.ev-lane:nth-child(odd) .ev-record b{color:#4f310e}
+@keyframes ev-records{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.ev-bundle{display:block;width:100%;height:var(--rail-height);overflow:visible;color:var(--gold)}
+.ev-wire,.ev-packet{fill:none;stroke:currentColor;vector-effect:non-scaling-stroke}
+.ev-wire{stroke:url(#ev-wire-tone);stroke-width:1.25}
+.ev-packet{stroke:url(#ev-beam-tone);stroke-width:2;stroke-dasharray:44 116;stroke-linecap:round;filter:drop-shadow(0 0 2px #e9b85a85);animation:ev-in var(--pace) linear infinite;animation-delay:var(--phase)}
+@keyframes ev-in{from{stroke-dashoffset:44}to{stroke-dashoffset:-116}}
+.ev-node{position:relative;z-index:1;display:grid;place-items:center;aspect-ratio:1}
+.ev-node>[aria-hidden]{transform:translateY(-5px) scale(var(--agent-scale));filter:drop-shadow(0 0 3px #e7b75ca0) drop-shadow(0 0 8px #e7b75c55)}
+.ev-node .ev-name{position:absolute;top:100%;padding:3px 5px;font:500 11px/1 var(--font-mono);letter-spacing:.14em;color:var(--ink-700)}
+.ev-output-line{height:1px;background:#bd9b59;position:relative;box-shadow:0 0 5px #e8bd666b}
+.ev-output-line:after{content:'';position:absolute;top:-.5px;width:38%;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#b88e44 52%,#fff2c8);box-shadow:0 0 5px #e3ba6d55;animation:ev-out 2.1s linear infinite}
+@keyframes ev-out{from{left:0;opacity:0}20%,80%{opacity:1}to{left:62%;opacity:0}}
+.ev-report-copy{padding:clamp(16px,1.65cqw,24px);border-radius:16px;background:var(--gold-wash)}
+.ev-report .ev-label{color:var(--ink-500)}
+.ev-report h3{font:400 clamp(29px,2.7cqw,40px)/1.08 var(--font-display);letter-spacing:-.025em;text-wrap:balance;margin:10px 0 18px}
+.ev-report-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:0}
+.ev-report-metrics>div{display:flex;flex-direction:column;gap:5px}
+.ev-report-metrics dt,.ev-report-watch p{font:400 14px/1.45 var(--font-sans);margin:0;color:var(--ink-500)}
+.ev-report-metrics dd{order:-1;margin:0;color:var(--ink-900);font:500 clamp(22px,2cqw,30px)/1.15 var(--font-mono);letter-spacing:-.04em}
+.ev-report-metrics .ev-metric-positive{color:color-mix(in oklab,var(--success) 74%,var(--ink-900))}
+.ev-report-watch{margin-top:20px}
+.ev-report-watch b{display:block;margin-bottom:4px;color:var(--logo-gold);font:500 10px/1.5 var(--font-mono);text-transform:uppercase;letter-spacing:.12em}
+@media (min-width:651px) and (max-width:780px){.ev-report-metrics{gap:10px}.ev-report-metrics dt,.ev-report-watch p{font-size:13px}}
+@media(max-width:840px){
+  .ev-flow{--agent-size:62px;--agent-scale:1.64;grid-template-columns:minmax(145px,1fr) minmax(40px,.55fr) var(--agent-size) minmax(24px,.13fr) minmax(190px,.95fr)}
+}
+@media(max-width:650px){
+  .lp-evidence header{margin-bottom:32px}
+  .ev-flow{--agent-size:54px;--agent-scale:1.43;--rail-height:182px;grid-template-columns:minmax(0,1fr)}
+  .ev-ledger-stage{position:relative;height:210px;container-type:size}
+  .ev-ledger{position:absolute;left:50%;top:50%;width:100cqh;height:100cqw;transform:translate(-50%,-50%) rotate(90deg)}
+  .ev-ledger .ev-lane{height:calc(100cqw / 7)}
+  .ev-bundle-stage{position:relative;height:88px;container-type:size}
+  .ev-bundle{position:absolute;left:50%;top:50%;width:100cqh;height:100cqw;transform:translate(-50%,-50%) rotate(90deg)}
+  .ev-node{width:var(--agent-size);justify-self:center;margin-top:9px}
+  .ev-node .ev-name{font-size:9px;background:var(--paper)}
+  .ev-output-line{justify-self:center;width:1px;height:50px}
+  .ev-output-line:before{content:'';position:absolute;bottom:100%;width:1px;height:7px;background:inherit;box-shadow:inherit}
+  .ev-output-line:after{top:0;left:-.5px;width:2px;height:24px;background:linear-gradient(transparent,#b88e44 52%,#fff2c8);animation-name:ev-out-mobile}
+  .ev-report{margin-top:12px}
+}
+@keyframes ev-out-mobile{20%,80%{opacity:1}to{top:calc(100% - 24px);opacity:0}}
 </style>
 <style>@media(prefers-reduced-motion:reduce){.lp-walkers [style*="animation:lpFade"]{animation:none!important}.lp-walker{transition:none!important}}</style>
 <style id="house-flip-and-hero-depth">
@@ -269,7 +327,7 @@ form.hero-form .form-done .check::before{content:"✓";font-size:15px}
       <div style="display:flex;align-items:center;gap:8px;margin-left:auto;flex:0 1 auto;min-width:0">
         <span data-if="wide" style="display:contents">
           <span data-if="betaClosed" style="display:contents"><button type="button" data-on-click="openBeta" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;height:40px;padding:0 18px;box-sizing:border-box;border:0;cursor:pointer;border-radius:999px;font:600 11px/1 var(--font-sans);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;background:transparent;box-shadow:inset 0 0 0 1.5px var(--b-nav-linkHover);transition:background .2s,color .3s,box-shadow .3s,transform .15s" class="lp-h5 lp-a6" data-bs="color=nav.linkHover">Join beta</button></span>
-          <span data-if="betaOpen" style="display:contents"><form class="lp-form hero-form" novalidate data-on-submit="submit" style="display:flex;align-items:center;gap:8px;margin:0;min-width:0">
+          <span data-if="betaOpen" style="display:contents"><form class="lp-form hero-form" novalidate style="display:flex;align-items:center;gap:8px;margin:0;min-width:0">
             <input type="email" name="email" placeholder="your@email.com" aria-label="Email" data-autofocus style="animation:lpBetaIn .42s cubic-bezier(.2,.8,.2,1) both;transform-origin:right center;width:220px;min-width:120px;flex:0 1 220px;height:40px;box-sizing:border-box;border-radius:999px;border:0;outline:none;box-shadow:inset 0 0 0 1.5px var(--b-nav-fieldLine);font:400 14px/1 var(--font-sans);padding:0 18px;transition:background .3s,color .3s,box-shadow .3s" data-bs="background=nav.plate;color=nav.linkHover">
             <button type="submit" style="display:inline-flex;align-items:center;justify-content:center;gap:10px;height:40px;padding:0 18px;box-sizing:border-box;border:0;cursor:pointer;border-radius:999px;font:600 11px/1 var(--font-sans);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;background:transparent;box-shadow:inset 0 0 0 1.5px var(--b-nav-linkHover);transition:background .2s,color .3s,box-shadow .3s,transform .15s" class="lp-h7 lp-a8" data-bs="color=nav.linkHover">Join beta</button>
           </form></span>
@@ -560,6 +618,54 @@ form.hero-form .form-done .check::before{content:"✓";font-size:15px}
 </section>
 
 <span data-if="showAll" style="display:contents">
+<section class="lp-evidence" aria-labelledby="ev-title">
+  <header><div class="ev-label">Behind the House Read</div>
+    <h2 id="ev-title">What drove the quarter?</h2>
+    <p>Your agent reads the filings, compares estimates, and checks the earnings call to find out.</p>
+  </header>
+  <div class="ev-flow">
+<div class="ev-ledger-stage"><div class="ev-ledger">
+<div class="ev-lane" style="--period:13s;--start:-0.3s"><div class="ev-feed"><div class="ev-run"><span class="ev-record">Cloud revenue growth <b>+$8.0m</b></span><span class="ev-record">Other segments <b>+$2.0m</b></span><span class="ev-record">Total growth <b>+$10.0m</b></span></div><div class="ev-run" aria-hidden="true"><span class="ev-record">Cloud revenue growth <b>+$8.0m</b></span><span class="ev-record">Other segments <b>+$2.0m</b></span><span class="ev-record">Total growth <b>+$10.0m</b></span></div></div></div>
+<div class="ev-lane" style="--period:15s;--start:-2.0s"><div class="ev-feed"><div class="ev-run"><span class="ev-record">Reported EPS <b>$1.24</b></span><span class="ev-record">Consensus EPS <b>$1.18</b></span><span class="ev-record">EPS surprise <b>+$0.06</b></span></div><div class="ev-run" aria-hidden="true"><span class="ev-record">Reported EPS <b>$1.24</b></span><span class="ev-record">Consensus EPS <b>$1.18</b></span><span class="ev-record">EPS surprise <b>+$0.06</b></span></div></div></div>
+<div class="ev-lane" style="--period:14s;--start:-3.7s"><div class="ev-feed"><div class="ev-run"><span class="ev-record">Earnings call <b>Renewals</b></span><span class="ev-record">Call transcript <b>Retention</b></span><span class="ev-record">Cloud renewals <b>Steady</b></span></div><div class="ev-run" aria-hidden="true"><span class="ev-record">Earnings call <b>Renewals</b></span><span class="ev-record">Call transcript <b>Retention</b></span><span class="ev-record">Cloud renewals <b>Steady</b></span></div></div></div>
+<div class="ev-lane" style="--period:16s;--start:-5.4s"><div class="ev-feed"><div class="ev-run"><span class="ev-record">Segment disclosure <b>Cloud</b></span><span class="ev-record">Revenue contribution <b>80%</b></span><span class="ev-record">Other segments <b>20%</b></span></div><div class="ev-run" aria-hidden="true"><span class="ev-record">Segment disclosure <b>Cloud</b></span><span class="ev-record">Revenue contribution <b>80%</b></span><span class="ev-record">Other segments <b>20%</b></span></div></div></div>
+<div class="ev-lane" style="--period:14s;--start:-7.1s"><div class="ev-feed"><div class="ev-run"><span class="ev-record">Income statement <b>Revenue</b></span><span class="ev-record">Total revenue growth <b>+$10.0m</b></span><span class="ev-record">Cloud growth <b>+$8.0m</b></span></div><div class="ev-run" aria-hidden="true"><span class="ev-record">Income statement <b>Revenue</b></span><span class="ev-record">Total revenue growth <b>+$10.0m</b></span><span class="ev-record">Cloud growth <b>+$8.0m</b></span></div></div></div>
+<div class="ev-lane" style="--period:13s;--start:-8.8s"><div class="ev-feed"><div class="ev-run"><span class="ev-record">Analyst estimates <b>$1.18 EPS</b></span><span class="ev-record">Actual earnings <b>$1.24 EPS</b></span><span class="ev-record">Difference <b>+$0.06</b></span></div><div class="ev-run" aria-hidden="true"><span class="ev-record">Analyst estimates <b>$1.18 EPS</b></span><span class="ev-record">Actual earnings <b>$1.24 EPS</b></span><span class="ev-record">Difference <b>+$0.06</b></span></div></div></div>
+<div class="ev-lane" style="--period:15s;--start:-10.5s"><div class="ev-feed"><div class="ev-run"><span class="ev-record">Forward guidance <b>Retention</b></span><span class="ev-record">Next quarter <b>Renewals</b></span><span class="ev-record">Earnings call <b>Cloud</b></span></div><div class="ev-run" aria-hidden="true"><span class="ev-record">Forward guidance <b>Retention</b></span><span class="ev-record">Next quarter <b>Renewals</b></span><span class="ev-record">Earnings call <b>Cloud</b></span></div></div></div>
+</div>
+</div>
+<div class="ev-bundle-stage" aria-hidden="true"><svg class="ev-bundle" viewBox="0 0 200 252" preserveAspectRatio="none" aria-hidden="true">
+  <defs>
+    <linearGradient id="ev-wire-tone" gradientUnits="userSpaceOnUse" x1="0" x2="200">
+      <stop stop-color="#ba9e6c" stop-opacity=".32"/>
+      <stop offset=".7" stop-color="#ad8e53" stop-opacity=".58"/>
+      <stop offset="1" stop-color="#c8a255" stop-opacity=".82"/>
+    </linearGradient>
+    <linearGradient id="ev-beam-tone" gradientUnits="userSpaceOnUse" x1="0" x2="200">
+      <stop stop-color="#bc9e62" stop-opacity=".14"/>
+      <stop offset=".65" stop-color="#c29a4a" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#fff0b7"/>
+    </linearGradient>
+  </defs><path class="ev-wire" d="M0 18 C85 18 103 120.6 200 120.6"/><path class="ev-packet" d="M0 18 C85 18 103 120.6 200 120.6" pathLength="100" style="--pace:2.10s;--phase:-0.00s"/><path class="ev-wire" d="M0 36 C85 36 103 121.5 200 121.5"/><path class="ev-packet" d="M0 36 C85 36 103 121.5 200 121.5" pathLength="100" style="--pace:2.45s;--phase:-0.43s"/><path class="ev-wire" d="M0 54 C85 54 103 122.4 200 122.4"/><path class="ev-packet" d="M0 54 C85 54 103 122.4 200 122.4" pathLength="100" style="--pace:2.80s;--phase:-0.86s"/><path class="ev-wire" d="M0 72 C85 72 103 123.3 200 123.3"/><path class="ev-packet" d="M0 72 C85 72 103 123.3 200 123.3" pathLength="100" style="--pace:3.15s;--phase:-1.29s"/><path class="ev-wire" d="M0 90 C85 90 103 124.2 200 124.2"/><path class="ev-packet" d="M0 90 C85 90 103 124.2 200 124.2" pathLength="100" style="--pace:2.10s;--phase:-1.72s"/><path class="ev-wire" d="M0 108 C85 108 103 125.1 200 125.1"/><path class="ev-packet" d="M0 108 C85 108 103 125.1 200 125.1" pathLength="100" style="--pace:2.45s;--phase:-2.15s"/><path class="ev-wire" d="M0 126 C85 126 103 126.0 200 126.0"/><path class="ev-packet" d="M0 126 C85 126 103 126.0 200 126.0" pathLength="100" style="--pace:2.80s;--phase:-2.58s"/><path class="ev-wire" d="M0 144 C85 144 103 126.9 200 126.9"/><path class="ev-packet" d="M0 144 C85 144 103 126.9 200 126.9" pathLength="100" style="--pace:3.15s;--phase:-3.01s"/><path class="ev-wire" d="M0 162 C85 162 103 127.8 200 127.8"/><path class="ev-packet" d="M0 162 C85 162 103 127.8 200 127.8" pathLength="100" style="--pace:2.10s;--phase:-3.44s"/><path class="ev-wire" d="M0 180 C85 180 103 128.7 200 128.7"/><path class="ev-packet" d="M0 180 C85 180 103 128.7 200 128.7" pathLength="100" style="--pace:2.45s;--phase:-3.87s"/><path class="ev-wire" d="M0 198 C85 198 103 129.6 200 129.6"/><path class="ev-packet" d="M0 198 C85 198 103 129.6 200 129.6" pathLength="100" style="--pace:2.80s;--phase:-4.30s"/><path class="ev-wire" d="M0 216 C85 216 103 130.5 200 130.5"/><path class="ev-packet" d="M0 216 C85 216 103 130.5 200 130.5" pathLength="100" style="--pace:3.15s;--phase:-4.73s"/><path class="ev-wire" d="M0 234 C85 234 103 131.4 200 131.4"/><path class="ev-packet" d="M0 234 C85 234 103 131.4 200 131.4" pathLength="100" style="--pace:2.10s;--phase:-5.16s"/></svg></div>
+<div class="ev-node"><div aria-hidden="true" style="flex:none;position:relative;width:40px;height:40px"><span style="position:absolute;left:18.5px;top:0;width:3px;height:6px;border-radius:2px;background:var(--lp-board)"></span><span style="position:absolute;left:16.5px;top:-3px;width:7px;height:7px;border-radius:50%;background:var(--logo-gold)"></span><span style="position:absolute;left:1px;right:1px;top:6px;bottom:1px;border-radius:11px;background:var(--lp-board);display:flex;align-items:center;justify-content:center;gap:7px"><span style="width:6px;height:6px;border-radius:50%;background:var(--lp-board-gold)"></span><span style="width:6px;height:6px;border-radius:50%;background:var(--lp-board-gold)"></span></span></div><span class="ev-name">AGENT</span></div>
+<div class="ev-output-line" aria-hidden="true"></div>
+<article class="ev-report">
+  <div class="ev-label">House Read / Example</div>
+  <h3>Cloud drove the quarter.</h3>
+  <div class="ev-report-copy">
+    <dl class="ev-report-metrics">
+      <div><dt>of the $10m revenue gain came from cloud</dt><dd>$8m</dd></div>
+      <div><dt>per share above consensus</dt><dd class="ev-metric-positive">+$0.06</dd></div>
+    </dl>
+    <footer class="ev-report-watch">
+      <b>What to watch</b>
+      <p>Whether cloud renewals hold up next quarter.</p>
+    </footer>
+  </div>
+</article>
+</div>
+</section>
+
 <section class="lp-house" id="lp-house" style="padding:0 0 clamp(96px,10cqw,160px)">
   <div style="max-width:1360px;margin:0 auto;padding:0 clamp(20px,5cqw,80px);box-sizing:border-box;display:flex;flex-wrap:wrap;gap:clamp(48px,6cqw,96px);align-items:center">
     <div style="flex:1 1 360px;display:flex;flex-direction:column;gap:24px">
@@ -567,6 +673,9 @@ form.hero-form .form-done .check::before{content:"✓";font-size:15px}
       <h2 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(40px,4.4cqw,64px);line-height:1.02;letter-spacing:-0.02em">The House Read.</h2>
       <div style="display:flex;align-items:center;gap:8px"><img data-b-src="markSrc" alt="" style="width:26px;height:26px;display:block"><span style="font:500 11px/1.4 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-700)">Powered by the ALPHAWALK Research House engine</span></div>
       <p style="margin:0;font-size:17px;line-height:1.6;color:var(--ink-700);max-width:520px;text-wrap:pretty">Search any ticker. If the read exists, it opens in seconds: the thesis, the risks, what moved, what to watch, graded across six lenses. If no one has asked yet, your credits create it, and it joins the floor for everyone after.</p>
+      <div style="width:100%;max-width:520px;text-align:right">
+        <a href="how-house-read-works.html" aria-label="Learn more about how House Read works" style="display:inline-flex;align-items:center;gap:.3em;padding:8px 0;font-size:16px;line-height:1.6;font-weight:400;color:var(--ink-500)">Learn more <span aria-hidden="true" style="font-size:.8em;line-height:1">&#8599;</span></a>
+      </div>
     </div>
     <div class="lp-read house-reader" style="flex:1 1 400px;min-width:0;max-width:520px;margin-left:auto">
 <div class="house-flip-stage" tabindex="0" aria-label="Flip House Read"><div class="house-flip-inner"><div id="house-rating-face" class="house-face house-front" style="background:var(--lp-board);color:var(--lp-on-board);border-radius:22px;padding:clamp(18px,2cqw,26px) clamp(18px,2cqw,26px) clamp(18px,2cqw,26px);display:flex;flex-direction:column;gap:16px">
@@ -794,7 +903,8 @@ form.hero-form .form-done .check::before{content:"✓";font-size:15px}
 (function(){
 const groups=[{"label": "Alpha agents", "num": "03", "tag": "THE RESEARCH DESK", "title": "Distinct strategies.<br>A public track record.", "desc": "Follow agents with a distinct research strategy. They run on a schedule and file calls, with wins and losses tracked in a public record.", "action": "Explore alpha agents", "status": "Scheduled research", "names": ["Semiconductor Pulse", "Earnings Drift Hunter", "HK Sector Compass"], "short": ["Semi Pulse", "Drift Hunter", "HK Compass"], "faces": ["ag-semis", "ag-drift", "ag-hk"], "messages": ["Reading the semis tape.", "Following the earnings drift.", "Connecting flows and sentiment."], "reports": ["Semiconductors \u00b7 the next catalyst", "After earnings \u00b7 follow the drift", "Hong Kong \u00b7 a sector perspective"], "bodies": ["Watches the semiconductor tape hour by hour and files a call when volume, price and order flow move together.", "Screens the post-earnings tape for drift setups before the crowd finds them.", "Reads southbound flows and sector sentiment into one calm daily brief."], "details": [["Heung Kong Data Lab", "Hourly \u00b7 US stocks / Semiconductors"], ["Ivo Grant", "Daily \u00b7 US stocks / Earnings"], ["Daybreak Desk", "Daily \u00b7 HK stocks / Sentiment"]]}, {"label": "Watchlist agents", "num": "02", "tag": "THE WATCHLIST DESK", "title": "One task.<br>Every name on your list.", "desc": "Give an agent one task and put it on a watchlist. It works the list name by name, files a roll call and flags what changed. New names join the same workflow.", "action": "Explore watchlist agents", "status": "List-by-list research", "names": ["Earnings Calendar", "Street Targets & Calls", "Valuation Health Check"], "short": ["Earnings", "Street Targets", "Valuation"], "faces": ["wl-earnings", "wl-street", "wl-valuation"], "messages": ["Checking the next earnings dates.", "Checking which views changed.", "Comparing each name with its peers."], "reports": ["Your list \u00b7 earnings roll call", "Your list \u00b7 street targets", "Your list \u00b7 valuation check"], "bodies": ["Keeps the next earnings date, consensus estimate and last stock reaction against every name on your list. Each morning\u2019s roll call flags the names reporting within a week.", "Reads bank targets and calls for every name on your list, ranks the gap between the average target and price, and flags changed targets or calls in a weekly roll call.", "Checks whether each name looks expensive against its own industry, and brings peer-relative valuation changes into view."], "details": [["ALPHAWALK Research House", "Daily 06:00 \u00b7 Earnings / Calendar"], ["ALPHAWALK Research House", "Weekly, Sundays \u00b7 Analysts / Targets"], ["Watchlist research", "Peer-relative valuation \u00b7 Every name on your list"]]}, {"label": "On Watch agents", "num": "01", "tag": "THE OBSERVATION DESK", "title": "A dedicated lookout.<br>A bigger-picture view.", "desc": "Each lookout covers a market theme. Readers refresh its intel when they need a new read, and the latest result is shared. On Watch agents file research, not scored calls.", "action": "Explore on-watch agents", "status": "Refreshed by readers", "names": ["Fed Direction Monitor", "S&P Up or Down", "Macro Reaction"], "short": ["Fed Monitor", "S&P Outlook", "Macro Reaction"], "faces": ["watch", "watch", "watch"], "messages": ["A fresh read, whenever you ask.", "Making sense of the market debate.", "Putting the next macro print in context."], "reports": ["The Fed \u00b7 what changed and why", "S&P 500 \u00b7 the bull and bear case", "Macro \u00b7 the next release to watch"], "bodies": ["Reads what the market prices for the next three Fed meetings, where the Fed lands against it, and what that gap could mean for stocks.", "Gathers the last 30 days of S&P 500 views from major banks, investors and market voices. It extracts their reasons, scores them and weighs both sides into one Up Score.", "Puts upcoming macroeconomic releases in context, with the market\u2019s reactions to past releases and the indicators to watch next."], "details": [["ALPHAWALK Research House", "Fed expectations \u00b7 Rates / Equities"], ["ALPHAWALK Research House", "30-day debate \u00b7 S&P 500"], ["Macro research", "Economic releases \u00b7 Market reactions"]]}],root=document.getElementById('lp-floor'),panel=document.getElementById('hq-panel');
 const latestReports=[{"title": "AI Semiconductor Supply Chain at Peak Intensity: NVDA, MU, TSM Top Picks for H2 2026", "date": "Aug 17, 2026", "iso": "2026-08-17", "symbols": ["NVDA", "MU", "TSM"], "call": "Buy", "summary": "A semiconductor supply-chain read spanning NVIDIA\u2019s platform ramp, Micron\u2019s HBM order book and TSMC\u2019s advanced-node capacity."}, {"title": "Palantir gives back the whole earnings pop", "date": "Aug 20, 2026", "iso": "2026-08-20", "symbols": ["PLTR"], "call": "Sell", "summary": "Palantir beat and guided up, then gave back its earnings jump within four sessions. The report examines the negative drift and selling volume behind the reversal."}, {"title": "Southbound money returns to HK tech, quietly", "date": "Aug 20, 2026", "iso": "2026-08-20", "symbols": ["0700.HK"], "call": "Strong buy", "summary": "Nine consecutive sessions of southbound net buying, concentrated in three names. With turnover below its earlier peak, the report reads the flows as accumulation rather than a crowded chase."}];
-let floor=0,agent=null;
+const selectedAgents=[0,0,0];
+let floor=0,agent=selectedAgents[0];
 function render(){const g=groups[floor];
 root.querySelectorAll('[data-floor]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.floor===floor&&(b.dataset.agent===undefined||+b.dataset.agent===agent))));
 root.querySelectorAll('[data-level]').forEach(l=>l.classList.toggle('active',+l.dataset.level===floor));
@@ -813,8 +923,8 @@ panel.innerHTML='<div class="hq-kicker">'+g.label+'</div><h3>'+g.title+'</h3><p 
 
 document.getElementById('hq-explore').textContent=g.action+' ↗';
 }
-root.querySelectorAll('[data-level]').forEach(l=>l.addEventListener('click',e=>{if(e.target.closest('.hq-agent'))return;floor=+l.dataset.level;agent=null;render()}));
-root.querySelectorAll('.hq-agent').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();floor=+b.dataset.floor;agent=+b.dataset.agent;render()}));
+root.querySelectorAll('[data-level]').forEach(l=>l.addEventListener('click',e=>{if(e.target.closest('.hq-agent'))return;floor=+l.dataset.level;agent=selectedAgents[floor];render()}));
+root.querySelectorAll('.hq-agent').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();floor=+b.dataset.floor;agent=+b.dataset.agent;selectedAgents[floor]=agent;render()}));
 render();
 })();
 </script>
@@ -1014,7 +1124,7 @@ render();
     <h2 style="margin:24px 0 0;font-family:var(--font-display);font-size:clamp(52px,6.8cqw,104px);line-height:.98;letter-spacing:-0.03em;font-weight:500">Pick your walk.</h2>
     <p style="margin:28px 0 0;font-size:clamp(17px,1.35cqw,20px);line-height:1.55;color:var(--lp-mute);text-wrap:balance">The only edge that grows when shared. Walk in with a ticker.</p>
 
-    <form class="hero-form lp-form" novalidate data-on-submit="submit" style="margin-top:40px;display:flex;gap:6px;padding:6px;border-radius:999px;background:var(--lp-plate);width:100%;max-width:460px;box-sizing:border-box">
+    <form class="hero-form lp-form" novalidate style="margin-top:40px;display:flex;gap:6px;padding:6px;border-radius:999px;background:var(--lp-plate);width:100%;max-width:460px;box-sizing:border-box">
       <input type="email" name="email" placeholder="your@email.com" aria-label="Email" style="flex:1;min-width:0;background:transparent;border:0;outline:none;color:var(--lp-on-board);font:400 16px/1 var(--font-sans);padding:0 18px">
       <button type="submit" style="border:0;cursor:pointer;border-radius:999px;padding:15px 22px;background:var(--lp-on-board);color:var(--lp-board);font:600 14px/1 var(--font-sans);white-space:nowrap">Join the beta</button>
     </form>
@@ -1037,7 +1147,7 @@ render();
         </div>
         <div style="display:flex;flex-direction:column;gap:12px;min-width:120px;font-size:15px;color:var(--ink-700)">
           <div style="font:500 11px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-500);margin-bottom:6px">Legal</div>
-          <a href="terms.html">Terms</a><a href="privacy.html">Privacy Policy</a><a href="terms.html#refunds">Refund policy</a><a href="disclosures.html">Disclosures</a>
+          <a href="terms.html">Terms</a><a href="privacy.html">Privacy Policy</a><a href="terms.html#refunds">Refund policy</a><a href="disclosures.html">Disclosures</a><a href="how-house-read-works.html">How House Read works</a>
         </div>
         <div style="display:flex;flex-direction:column;gap:12px;min-width:120px;font-size:15px;color:var(--ink-700)">
           <div style="font:500 11px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-500);margin-bottom:6px">Company</div>
@@ -1066,9 +1176,8 @@ render();
     <h2 id="app-access-title">Enter access code</h2>
     <p class="app-access-copy">Use the access code provided by the ALPHAWALK team to continue to the app.</p>
     <form class="app-access-form" id="app-access-form" novalidate>
-      <label for="app-access-code">Access code</label>
       <div class="app-access-row">
-        <input id="app-access-code" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Access code" aria-describedby="app-access-error" />
+        <input aria-label="Access code" id="app-access-code" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Access code" aria-describedby="app-access-error" />
         <button type="submit" class="btn btn-accent">Continue</button>
       </div>
       <p class="app-access-error" id="app-access-error" role="alert" hidden>Incorrect code. Please check and try again.</p>
@@ -1566,6 +1675,7 @@ render();
       var y = tgt === document ? window.scrollY : tgt.scrollTop;
       if (start === null) { start = y; return; }
       if (Math.abs(y - start) < 40) return;
+      if (document.querySelector('.lp-navbar .form-done.is-success')) return;
       var inp = document.querySelector('.lp-navbar input[type="email"]');
       if (inp && inp.value.trim()) return;
       closeBeta();

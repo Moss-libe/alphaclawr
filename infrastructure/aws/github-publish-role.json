@@ -120,6 +120,9 @@
                       "Fn::Sub": "arn:${AWS::Partition}:s3:::${WebsiteBucketName}/favicon.svg"
                     },
                     {
+                      "Fn::Sub": "arn:${AWS::Partition}:s3:::${WebsiteBucketName}/how-house-read-works.html"
+                    },
+                    {
                       "Fn::Sub": "arn:${AWS::Partition}:s3:::${WebsiteBucketName}/index.html"
                     },
                     {

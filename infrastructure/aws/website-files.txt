@@ -14,6 +14,7 @@ brand/plate-press.png
 disclosures.html
 email-submit.js
 favicon.svg
+how-house-read-works.html
 index.html
 pricing.html
 privacy.html

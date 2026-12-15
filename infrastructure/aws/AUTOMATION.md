@@ -8,7 +8,7 @@ This workflow publishes the existing website to the new AWS account. It does not
 | --- | --- |
 | `.github/workflows/deploy-website.yml` | Validate pull requests; publish main pushes and manual runs on main |
 | `scripts/deploy_website.py` | Validate and stage the allowlist, upload each object, invalidate CloudFront, verify live content |
-| `infrastructure/aws/website-files.txt` | The exact 19 static files permitted for upload |
+| `infrastructure/aws/website-files.txt` | The exact 20 static files permitted for upload |
 | `infrastructure/aws/deploy-config.json` | Public deployment targets and the complete current subscription API URL |
 | `infrastructure/aws/github-publish-role.json` | A separate CloudFormation template for the publishing role only |
 
@@ -54,7 +54,7 @@ The role and provider are scoped to this repository/main subject. Do not add a G
 
 The publisher copies only allowlisted files into a temporary staging directory, rejects symlinks and unsafe paths, and verifies that the committed IAM object list exactly matches the upload list. It uploads resources before pages and `index.html` last. HTML/JavaScript/CSS use `Cache-Control: no-cache`; images and fonts use `public, max-age=86400`. Each upload is checked with its SHA-256 checksum, content length, content type, and cache header.
 
-It invalidates the 19 file paths plus `/` and waits for completion. It then compares all 19 files over the canonical HTTPS website to the local bytes, checks the homepage and subscription script on www and the default CloudFront hostname, and validates CORS for all three origins. One deliberately invalid email request checks the new API's 400 response without creating a subscriber. The job summary records the revision, file count, and invalidation ID.
+It invalidates the 20 file paths plus `/` and waits for completion. It then compares all 20 files over the canonical HTTPS website to the local bytes, checks the homepage and subscription script on www and the default CloudFront hostname, and validates CORS for all three origins. One deliberately invalid email request checks the new API's 400 response without creating a subscriber. The job summary records the revision, file count, and invalidation ID.
 
 Deployments are serialized and an active publication is not cancelled by a later push. The process is an ordered static-file update, not an atomic site swap. If it fails after some uploads, inspect the log and publish the corrected current main revision. To roll back content, create a revert commit on main; replaying an older run is intentionally blocked by the current-main check.
 
@@ -62,7 +62,7 @@ Deployments are serialized and an active publication is not cancelled by a later
 
 The role can only:
 
-- `s3:GetObject` and `s3:PutObject` on the **19 explicitly listed object ARNs** in the website bucket.
+- `s3:GetObject` and `s3:PutObject` on the **20 explicitly listed object ARNs** in the website bucket.
 - `cloudfront:CreateInvalidation` and `cloudfront:GetInvalidation` on distribution `E8NOVXBQ9GKY6` in the new account.
 
 It has no bucket listing, object deletion, ACL, tagging, CloudFormation, IAM, DynamoDB, DNS, Lambda, API Gateway, or old-account permissions. AWS `GetCallerIdentity` is used to verify the session; it does not require granting an additional IAM action.
