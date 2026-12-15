@@ -1987,5 +1987,16 @@ render();
  document.querySelectorAll('.lp-walker').forEach(function(card){card.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();card.click()}})});
 })();
 </script>
+<script id="linked-app-entry">
+(function(){
+  var url = new URL(window.location.href);
+  if (url.searchParams.get('open-app') !== '1') return;
+  var entry = document.querySelector('[data-app-gate]');
+  if (!entry) return;
+  entry.click();
+  url.searchParams.delete('open-app');
+  window.history.replaceState(null, '', url.pathname + url.search + url.hash);
+})();
+</script>
 </body>
 </html>
