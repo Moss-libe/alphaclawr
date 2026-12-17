@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <title>How House Read works · ALPHAWALK</title>
-<meta name="description" content="How ALPHAWALK publishes House Reads, assesses six dimensions, and calculates each rating." />
+<meta name="description" content="How ALPHAWALK publishes House Reads, assesses six dimensions and calculates each rating." />
 <meta name="theme-color" content="#F4F1EA" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -242,8 +242,83 @@ svg{ display:block; }
 .aw-footer-legal{margin:clamp(56px,5vw,80px) 0 0;max-width:820px;font-size:13px;line-height:1.65;color:var(--ink-500)}
 .aw-footer-meta{margin-top:28px;font:400 11px/1.4 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-500)}
 </style>
+
+<link rel="canonical" href="https://alphawalk.ai/how-house-read-works.html" />
+<style id="policy-reader-styles">
+/* Shared policy reader: editorial typography, a restrained outline, and full-width tables. */
+html{scroll-padding-top:116px}
+.skip-link{position:fixed;left:16px;top:-80px;z-index:500;padding:12px 18px;background:var(--ink-900);color:white;border-radius:4px}
+.skip-link:focus{top:12px}
+.policy-main{padding:64px 0 96px;border-bottom:1px solid var(--ink-200)}
+.policy-shell{max-width:1200px;margin:0 auto;padding:0 var(--gut)}
+.policy-breadcrumb{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:30px;font:400 12px/1.6 var(--font-sans);color:var(--ink-500)}
+.policy-breadcrumb a:hover{text-decoration:underline;text-underline-offset:4px}
+.policy-masthead{padding-bottom:40px;margin-bottom:44px;border-bottom:1px solid var(--ink-200)}
+.policy-masthead .kicker{margin-bottom:20px;color:var(--brass,#9C7536)}
+.policy-masthead h1{max-width:980px;font:400 clamp(38px,5.2vw,66px)/1.07 var(--font-display);letter-spacing:-.025em;text-wrap:balance;overflow-wrap:break-word}
+.policy-meta{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;margin-top:24px;font:400 12px/1.7 var(--font-sans);color:var(--ink-500)}
+.policy-meta a{text-decoration:underline;text-underline-offset:4px}
+.policy-layout{display:grid;grid-template-columns:232px minmax(0,1fr);gap:64px;align-items:start}
+.policy-sidebar{position:sticky;top:110px;min-width:0}
+.policy-outline{border-top:1px solid var(--ink-200);border-bottom:1px solid var(--ink-200)}
+.policy-outline summary{padding:17px 0;font:500 11px/1.5 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;cursor:pointer;color:var(--ink-700)}
+.policy-outline ol{list-style:none;padding:0 8px 18px 0;margin:0;max-height:calc(100dvh - 260px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--ink-300) transparent}
+.policy-outline li+li{margin-top:3px}
+.policy-outline a{display:block;padding:6px 8px;border-left:2px solid transparent;font:400 12px/1.55 var(--font-sans);color:var(--ink-500);overflow-wrap:break-word}
+.policy-outline a:hover,.policy-outline a[aria-current]{color:var(--ink-900);border-color:var(--brass,#9C7536);background:var(--ink-50)}
+.policy-outline .outline-level-3{padding-left:14px}
+.policy-sidebar-back{display:inline-block;margin-top:20px;font:400 12px/1.5 var(--font-sans);color:var(--ink-500)}
+.policy-sidebar-back:hover{color:var(--ink-900)}
+.policy-prose{min-width:0;max-width:788px;font-size:16px;line-height:1.8;color:var(--ink-700);overflow-wrap:anywhere}
+.policy-prose>p:first-child{margin-top:0}
+.policy-prose p{font-size:inherit;line-height:inherit;margin:0 0 18px;color:inherit}
+.policy-prose h2,.policy-prose h3{scroll-margin-top:0;overflow-wrap:break-word;color:var(--ink-900);text-wrap:pretty}
+.policy-prose h2{font:400 clamp(25px,2.7vw,32px)/1.23 var(--font-display);letter-spacing:-.012em;margin:52px 0 22px;padding-top:28px;border-top:1px solid var(--ink-200)}
+.policy-prose>h2:first-child{margin-top:0;padding-top:0;border-top:0}
+.policy-prose h3{font:500 19px/1.45 var(--font-sans);margin:32px 0 16px}
+.policy-prose h2 strong,.policy-prose h3 strong{font-weight:inherit}
+.policy-prose strong{font-weight:600;color:var(--ink-900)}
+.policy-prose em{font-style:italic}
+.policy-prose a{color:var(--ink-900);text-decoration:underline;text-decoration-color:var(--ink-300);text-underline-offset:3px}
+.policy-prose a:hover{text-decoration-color:var(--brass,#9C7536);color:var(--brass,#9C7536)}
+.policy-prose .policy-list{padding-left:28px;margin:18px 0 24px}
+.policy-prose .policy-list li{position:relative;padding-left:10px;margin:0 0 12px}
+.policy-prose .policy-list li>p{margin-bottom:10px}
+.policy-list-marker{position:absolute;right:calc(100% + 2px);top:0;min-width:20px;text-align:right;white-space:nowrap;color:var(--ink-700);font-variant-numeric:tabular-nums}
+.policy-table-wrap{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;margin:26px 0 32px;border:1px solid var(--ink-200);border-radius:3px;scrollbar-width:thin;scrollbar-color:var(--ink-300) var(--ink-50)}
+.policy-table-wrap:focus-visible{outline:2px solid var(--brass,#9C7536);outline-offset:4px}
+.policy-prose table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;line-height:1.6;table-layout:auto}
+.policy-prose th,.policy-prose td{padding:16px 18px;vertical-align:top;border-bottom:1px solid var(--ink-200);min-width:110px}
+.policy-prose th{font-weight:500;background:var(--ink-50);color:var(--ink-900)}
+.policy-prose th p,.policy-prose td p{margin:0 0 8px}
+.policy-prose th p:last-child,.policy-prose td p:last-child{margin-bottom:0}
+.policy-prose tr:last-child td{border-bottom:0}
+.policy-prose table[data-columns="4"]{min-width:680px}
+.policy-prose table[data-columns="6"]{min-width:1020px}
+.policy-prose table[data-columns="6"] th:nth-child(2){min-width:230px}
+.policy-prose table[data-columns="6"] th:nth-child(3){min-width:200px}
+.policy-prose table[data-columns="2"] th:first-child{width:42%}
+.policy-related{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:56px;padding-top:24px;border-top:1px solid var(--ink-200);font-size:13px;color:var(--ink-500)}
+.policy-related a{text-decoration:underline;text-underline-offset:4px}
+.aw-footer-top{display:grid;grid-template-columns:minmax(200px,.85fr) minmax(0,2fr);gap:64px}
+.aw-footer-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.aw-footer-col{min-width:0;font-size:13px;line-height:1.6;gap:10px}
+.aw-footer-label{font-size:10px;line-height:1.5;letter-spacing:.09em}
+.aw-footer-col a{overflow-wrap:anywhere}
+.aw-footer-brand{min-width:0}
+@media(max-width:1050px){.policy-layout{grid-template-columns:200px minmax(0,1fr);gap:40px}.aw-footer-top{grid-template-columns:1fr;gap:36px}.aw-footer-brand{max-width:420px}}
+@media(max-width:760px){
+ .policy-main{padding:32px 0 56px}.policy-breadcrumb{margin-bottom:22px}.policy-masthead{padding-bottom:28px;margin-bottom:26px}.policy-masthead .kicker{font-size:10px;margin-bottom:16px}.policy-meta{margin-top:20px;gap:6px 18px}
+ .policy-layout{grid-template-columns:minmax(0,1fr);gap:28px}.policy-sidebar{position:static}.policy-outline summary{padding:16px 0}.policy-outline ol{max-height:300px}.policy-sidebar-back{display:none}
+ .policy-prose{font-size:15px;line-height:1.8}.policy-prose h2{margin-top:40px;padding-top:24px}.policy-prose th,.policy-prose td{padding:12px 14px}.policy-prose table{font-size:13px}.policy-prose .policy-list{padding-left:24px}
+ .aw-footer-cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 22px}.aw-footer-col{font-size:14px}.aw-footer-label{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.aw-navbar,.aw-footer,.policy-sidebar,.policy-breadcrumb,.policy-related,.skip-link{display:none!important}.policy-main{padding:0;border:0}.policy-shell{max-width:none;padding:0}.policy-layout{display:block}.policy-prose{max-width:none;font-size:10pt;line-height:1.5}.policy-masthead h1{font-size:28pt}.policy-prose h2{font-size:18pt;break-after:avoid}.policy-prose h3{break-after:avoid}.policy-prose p,.policy-prose li{orphans:3;widows:3}.policy-table-wrap{overflow:visible}.policy-prose table{min-width:0!important;font-size:8pt}.policy-prose th,.policy-prose td{padding:7px;min-width:0!important}.policy-prose table[data-columns="6"] th:nth-child(2),.policy-prose table[data-columns="6"] th:nth-child(3){min-width:0}body::after{display:none}}
+</style>
 </head>
 <body>
+
 
 <div class="aw-navbar">
   <div class="aw-shell">
@@ -262,81 +337,140 @@ svg{ display:block; }
   </div>
 </div>
 
-<main class="page"><div class="disc-shell">
-<header class="disc-head"><span class="kicker"><span class="dot"></span>HOW HOUSE READ WORKS</span>
-<h1>How the house reads.</h1><div class="disc-meta">In brief</div>
-<p class="lede">House Read is ALPHAWALK&#x27;s AI-generated company research format. Every House Read is produced through the same defined sequence of steps, assessed on the same six dimensions and combined using the same fixed weights. Each report is made available to all Users on the same terms and is the same for every User.</p></header><div class="disc-list">
-<section class="disc-section" id="section-1"><span class="num">01</span><h2>How House Read is published</h2>
-<p><em>Coverage.</em> House Read is available for every stock searchable on the ALPHAWALK platform, being the stocks in the S&amp;P 500, Nasdaq 100, DJIA, HSI, HSCEI and HSTECH.</p>
-<p><em>Generation and refresh.</em> A Plan User may select a stock and pay credits to cause a new House Read to be generated. Non-Plan Users are not able to cause a House Read to be generated. If no new House Read is triggered by any User for a stock for over 30 days, the platform automatically triggers a fresh House Read for that stock. As a result, House Reads are refreshed across the full coverage list on a recurring basis, whether or not any User requests them.</p>
-<p>Paying credits causes a report to be generated. It does not change what the report says.</p>
-<p><em>Access and plans.</em> ALPHAWALK is a subscription-based platform. Each House Read, once generated, becomes available to all Users on the same terms rather than remaining private. The output is technically identical for every User, including the User who caused it to be generated.</p>
-<p>Non-Plan Users have a cap on how many House Reads they can read, but are free to choose any within that limit. Plan Users are not subject to that cap.</p>
-<p>A Plan affects whether a User can cause a House Read to be generated and how many House Reads a User can read. It does not change the content of any House Read, and no Plan provides a different or personalized version.</p>
-</section>
-<section class="disc-section" id="section-2"><span class="num">02</span><h2>Relationship with covered companies</h2>
-<ul><li>ALPHAWALK does not receive payment or other consideration from covered companies in connection with House Read.</li><li>Covered companies do not review or approve a House Read before it is made available.</li><li>ALPHAWALK does not hold or trade positions in covered stocks for its own account.</li></ul>
-</section>
-<section class="disc-section" id="section-3"><span class="num">03</span><h2>Not prepared for any individual User</h2>
-<p>The methodology for House Reads is standardized and pre-determined for all stocks. It does not take into account the requesting User&#x27;s portfolio, holdings, watchlist, investment objectives, risk tolerance, financial circumstances or other User-specific information. No User-specific data is fed into a House Read.</p>
-<p>Users are not able to modify or influence the methodology, assumptions, criteria or conclusions of a House Read, nor to request a personalized assessment.</p>
-</section>
-<section class="disc-section" id="section-4"><span class="num">04</span><h2>The workflow, step by step</h2>
-<p><em>Step 1: Information gathering.</em> The process begins with the collection of relevant financial statements, valuation inputs, market data, company developments and other available research materials.</p>
-<p>Where an earlier House Read exists, the workflow also incorporates that report as context, allowing the analysis to consider developments since the previous assessment.</p>
-<p>The information available to a particular report depends on source coverage, reporting periods and data availability. Each report carries a stated reference date, and the analysis should be understood in the context of that date. Developments after the reference date are not reflected until a new House Read is generated.</p>
-<p><em>Step 2: Assessment across six dimensions.</em> The company is assessed on six analytical dimensions. Each dimension is evaluated against its own criteria, with relevant consideration of industry peers and the company&#x27;s historical performance, and each receives its own grade.</p>
-<p>A grade is the result of assessing one dimension against its criteria, expressed on a five-point letter scale: A, B, C, D or F, where A is the strongest grade and F the weakest.</p>
-<table aria-label="Dimension weights"><thead><tr><th scope="col">Dimension</th><th scope="col">Weighting</th><th scope="col">Group</th></tr></thead><tbody>
-<tr><td>Competitive position</td><td>20%</td><td>Fundamental</td></tr>
-<tr><td>Valuation</td><td>20%</td><td>Fundamental</td></tr>
-<tr><td>Financial health</td><td>20%</td><td>Fundamental</td></tr>
-<tr><td>Management</td><td>15%</td><td>Fundamental</td></tr>
-<tr><td>Price momentum</td><td>12.5%</td><td>Market-oriented</td></tr>
-<tr><td>Market sentiment</td><td>12.5%</td><td>Market-oriented</td></tr>
-</tbody></table>
-<p>The four fundamental dimensions account for 75% of the assessment, and the two market-oriented dimensions account for the remaining 25%.</p>
-<p><em>Step 3: Rating calculation.</em> The dimensional grades are converted into numerical values and combined programmatically using the predefined weights above.</p>
-<p>The resulting weighted score is mapped to a baseline rating under established rating bands. This separates the dimensional assessments from the arithmetic used to aggregate them, so that the same calculation framework is applied consistently across reports.</p>
-<p>A rating is the output of this calculation, after any limited adjustment described in Step 4, expressed as one of five rating categories, as shown on each report. It reflects the framework&#x27;s assessment of the company as at the report&#x27;s reference date.</p>
-<p><em>Step 4: Limited adjustment.</em> The framework permits a limited departure from the baseline where a single material consideration is insufficiently reflected in the weighted assessment. Examples may include a significant governance concern or an exceptional valuation condition. Any adjustment is restricted to one rating category and must be accompanied by an explicit explanation. Users are not able to request or influence any such adjustment.</p>
-<p><em>Step 5: Report assembly and checks.</em> The workflow produces the scorecard, analytical narrative and supporting report sections. These components are assembled and subjected to automated structural and consistency checks, with a repair process where required before publication.</p>
-</section>
-<section class="disc-section" id="section-5"><span class="num">05</span><h2>Limitations</h2>
-<p>The automated checks support consistency of presentation and adherence to the report framework. They do not guarantee the completeness or accuracy of underlying data or AI-generated analysis.</p>
-</section>
-<section class="disc-section" id="section-6"><span class="num">06</span><h2>Understanding a House Read</h2>
-<ul><li>A House Read reflects the information available to the workflow at its reference date.</li><li>The rating is the output of the framework described above. It is read together with the six dimensional grades and the narrative that explain how it was reached.</li><li>A House Read is the same for every User and is not prepared for any individual User.</li><li>A House Read is AI-generated and may contain incomplete or inaccurate information.</li></ul>
-<p>House Read ratings and commentary are provided for general informational purposes and should not be relied upon as personalized investment advice.</p>
-</section></div></div></main>
+<a class="skip-link" href="#policy-content">Skip to policy content</a>
+<main class="policy-main" id="top">
+ <div class="policy-shell">
+  <div class="policy-breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Research methodology</span></div>
+  <header class="policy-masthead">
+   <span class="kicker"><span class="dot"></span>Research methodology</span>
+   <h1>How House Read works</h1>
+   <div class="policy-meta"><span>Last updated · <time datetime="2026-12-16">2026-12-16</time></span><a href="mailto:legal@alphawalk.ai">legal@alphawalk.ai</a></div>
+  </header>
+  <div class="policy-layout">
+   <aside class="policy-sidebar" aria-label="Document contents">
+    <details class="policy-outline" open><summary>On this page</summary><nav aria-label="On this page"><ol><li class="outline-level-2"><a href="#section-in-brief">In brief</a></li><li class="outline-level-2"><a href="#section-1-how-house-read-is-published">1. How House Read is published</a></li><li class="outline-level-2"><a href="#section-2-relationship-with-covered-companies">2. Relationship with covered companies</a></li><li class="outline-level-2"><a href="#section-3-not-prepared-for-any-individual-user">3. Not prepared for any individual User</a></li><li class="outline-level-2"><a href="#section-4-the-workflow-step-by-step">4. The workflow, step by step</a></li><li class="outline-level-2"><a href="#section-5-limitations">5. Limitations</a></li><li class="outline-level-2"><a href="#section-6-understanding-a-house-read">6. Understanding a House Read</a></li></ol></nav></details>
+    <a class="policy-sidebar-back" href="#top">Back to top ↑</a>
+   </aside>
+   <div class="policy-reading">
+    <article class="policy-prose" id="policy-content"><h2 id="section-in-brief" data-source-paragraph="2"><strong>In brief</strong></h2>
 
+<p data-source-paragraph="3">House Read is ALPHAWALK's AI-generated company research format. Every House Read is produced through the same defined sequence of steps, assessed on the same six dimensions and combined using the same fixed weights. Each report is made available to all Users on the same terms and is the same for every User.</p>
+
+<h2 id="section-1-how-house-read-is-published" data-source-paragraph="4"><strong>1. How House Read is published</strong></h2>
+
+<p data-source-paragraph="5"><strong>Coverage. </strong>House Read is available for every stock searchable on the ALPHAWALK platform.</p>
+
+<p data-source-paragraph="6"><strong>Generation and refresh. </strong>A Plan User may select a stock and pay credits to cause a new House Read to be generated. Non-Plan Users are not able to cause a House Read to be generated. For any stock that already has a House Read, if no new House Read is triggered by any User for over 30 days, the platform automatically triggers a fresh House Read for that stock. As a result, every existing House Read is refreshed on a recurring basis, whether or not any User requests it.</p>
+
+<p data-source-paragraph="7">Paying credits causes a report to be generated. It does not change what the report says.</p>
+
+<p data-source-paragraph="8"><strong>Access and plans. </strong>ALPHAWALK is a subscription-based platform. Each House Read, once generated, becomes available to all Users on the same terms rather than remaining private. The output is technically identical for every User, including the User who caused it to be generated.</p>
+
+<p data-source-paragraph="9">Non-Plan Users have a cap on how many House Reads they can read, but are free to choose any within that limit. Plan Users are not subject to that cap.</p>
+
+<p data-source-paragraph="10">A Plan affects whether a User can cause a House Read to be generated and how many House Reads a User can read. It does not change the content of any House Read, and no Plan provides a different or personalized version.</p>
+
+<h2 id="section-2-relationship-with-covered-companies" data-source-paragraph="11"><strong>2. Relationship with covered companies</strong></h2>
+
+<ul class="policy-list" style="list-style: none;" data-number-format="bullet"><li><p data-source-paragraph="12"><span class="policy-list-marker" data-generated-marker="true">•</span> ALPHAWALK does not receive payment or other consideration from covered companies in connection with House Read.</p></li>
+<li><p data-source-paragraph="13"><span class="policy-list-marker" data-generated-marker="true">•</span> Covered companies do not review or approve a House Read before it is made available.</p></li>
+<li><p data-source-paragraph="14"><span class="policy-list-marker" data-generated-marker="true">•</span> ALPHAWALK does not hold or trade positions in covered stocks for its own account.</p></li></ul>
+
+<h2 id="section-3-not-prepared-for-any-individual-user" data-source-paragraph="15"><strong>3. Not prepared for any individual User</strong></h2>
+
+<p data-source-paragraph="16">The methodology for House Reads is standardized and pre-determined for all stocks. It does not take into account the requesting User's portfolio, holdings, watchlist, investment objectives, risk tolerance, financial circumstances or other User-specific information. No User-specific data is fed into a House Read.</p>
+
+<p data-source-paragraph="17">Users are not able to modify or influence the methodology, assumptions, criteria or conclusions of a House Read, nor to request a personalized assessment.</p>
+
+<h2 id="section-4-the-workflow-step-by-step" data-source-paragraph="18"><strong>4. The workflow, step by step</strong></h2>
+
+<p data-source-paragraph="19"><strong>Step 1: Information gathering. </strong>The process begins with the collection of relevant financial statements, valuation inputs, market data, company developments and other available research materials.</p>
+
+<p data-source-paragraph="20">Where an earlier House Read exists, the workflow also incorporates that report as context, allowing the analysis to consider developments since the previous assessment.</p>
+
+<p data-source-paragraph="21">The information available to a particular report depends on source coverage, reporting periods and data availability. Each report carries a stated reference date, and the analysis should be understood in the context of that date. Developments after the reference date are not reflected until a new House Read is generated.</p>
+
+<p data-source-paragraph="22"><strong>Step 2: Assessment across six dimensions. </strong>The company is assessed on six analytical dimensions. Each dimension is evaluated against its own criteria, with relevant consideration of industry peers and the company's historical performance, and each receives its own grade.</p>
+
+<p data-source-paragraph="23">A grade is the result of assessing one dimension against its criteria, expressed on a five-point letter scale: A, B, C, D or F, where A is the strongest grade and F the weakest.</p>
+
+<div class="policy-table-wrap" tabindex="0" role="region" aria-label="4. The workflow, step by step — table"><table data-columns="3"><thead><tr><th scope="col"><p data-source-paragraph="24"><strong>Dimension</strong></p></th><th scope="col"><p data-source-paragraph="25"><strong>Weighting</strong></p></th><th scope="col"><p data-source-paragraph="26"><strong>Group</strong></p></th></tr></thead><tbody><tr><td><p data-source-paragraph="27">Competitive position</p></td><td><p data-source-paragraph="28">20%</p></td><td><p data-source-paragraph="29">Fundamental</p></td></tr>
+<tr><td><p data-source-paragraph="30">Valuation</p></td><td><p data-source-paragraph="31">20%</p></td><td><p data-source-paragraph="32">Fundamental</p></td></tr>
+<tr><td><p data-source-paragraph="33">Financial health</p></td><td><p data-source-paragraph="34">20%</p></td><td><p data-source-paragraph="35">Fundamental</p></td></tr>
+<tr><td><p data-source-paragraph="36">Management</p></td><td><p data-source-paragraph="37">15%</p></td><td><p data-source-paragraph="38">Fundamental</p></td></tr>
+<tr><td><p data-source-paragraph="39">Price momentum</p></td><td><p data-source-paragraph="40">12.5%</p></td><td><p data-source-paragraph="41">Market-oriented</p></td></tr>
+<tr><td><p data-source-paragraph="42">Market sentiment</p></td><td><p data-source-paragraph="43">12.5%</p></td><td><p data-source-paragraph="44">Market-oriented</p></td></tr></tbody></table></div>
+
+<p data-source-paragraph="45">The four fundamental dimensions account for 75% of the assessment, and the two market-oriented dimensions account for the remaining 25%.</p>
+
+<p data-source-paragraph="46"><strong>Step 3: Rating calculation. </strong>The dimensional grades are converted into numerical values and combined programmatically using the predefined weights above.</p>
+
+<p data-source-paragraph="47">The resulting weighted score is mapped to a baseline rating under established rating bands. This separates the dimensional assessments from the arithmetic used to aggregate them, so that the same calculation framework is applied consistently across reports.</p>
+
+<p data-source-paragraph="48">A rating is the output of this calculation, after any limited adjustment described in Step 4, expressed as one of five rating categories, as shown on each report. It reflects the framework's assessment of the company as at the report's reference date.</p>
+
+<p data-source-paragraph="49"><strong>Step 4: Limited adjustment. </strong>The framework permits a limited departure from the baseline where a single material consideration is insufficiently reflected in the weighted assessment. Examples may include a significant governance concern or an exceptional valuation condition. Any adjustment is restricted to one rating category and must be accompanied by an explicit explanation. Users are not able to request or influence any such adjustment.</p>
+
+<p data-source-paragraph="50"><strong>Step 5: Report assembly and checks. </strong>The workflow produces the scorecard, analytical narrative and supporting report sections. These components are assembled and subjected to automated structural and consistency checks, with a repair process where required before publication.</p>
+
+<h2 id="section-5-limitations" data-source-paragraph="51"><strong>5. Limitations</strong></h2>
+
+<p data-source-paragraph="52">The automated checks support consistency of presentation and adherence to the report framework. They do not guarantee the completeness or accuracy of underlying data or AI-generated analysis.</p>
+
+<h2 id="section-6-understanding-a-house-read" data-source-paragraph="53"><strong>6. Understanding a House Read</strong></h2>
+
+<ul class="policy-list" style="list-style: none;" data-number-format="bullet"><li><p data-source-paragraph="54"><span class="policy-list-marker" data-generated-marker="true">•</span> A House Read reflects the information available to the workflow at its reference date.</p></li>
+<li><p data-source-paragraph="55"><span class="policy-list-marker" data-generated-marker="true">•</span> The rating is the output of the framework described above. It is read together with the six dimensional grades and the narrative that explain how it was reached.</p></li>
+<li><p data-source-paragraph="56"><span class="policy-list-marker" data-generated-marker="true">•</span> A House Read is the same for every User and is not prepared for any individual User.</p></li>
+<li><p data-source-paragraph="57"><span class="policy-list-marker" data-generated-marker="true">•</span> A House Read is AI-generated and may contain incomplete or inaccurate information.</p></li></ul>
+
+<p data-source-paragraph="58">House Read ratings and commentary are provided for general informational purposes and should not be relied upon as personalized investment advice.</p></article>
+    <div class="policy-related"><a href="#top">Back to top ↑</a><a href="index.html">Return to ALPHAWALK ↗</a></div>
+   </div>
+  </div>
+ </div>
+</main>
 <footer class="aw-footer">
   <div class="aw-shell">
     <div class="aw-footer-top">
       <div class="aw-footer-brand">
-        <a href="index.html" class="aw-lockup" aria-label="ALPHAWALK"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 706.03 180" role="img" aria-label="ALPHAWALK" style="height:40px;width:auto;display:block;color:var(--ink-900);--lp-lockup-gold:var(--brass,#9C7536)"><g transform="translate(71.9578947368421,90) scale(0.968421052631579) translate(-50,-48.5)"><path d="M18,96 L41.46,76.94 Q50,70 58.54,76.94 L82,96" stroke="currentColor" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M18,62 L41.46,42.94 Q50,36 58.54,42.94 L82,62" stroke="currentColor" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M18,28 L41.46,8.94 Q50,2 58.54,8.94 L82,28" stroke="var(--lp-lockup-gold)" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(149.92,114.43)"><path d="M28.07-48.86L44.66 0L36.40 0L32.13-13.23L13.86-13.23L9.52 0L1.54 0L18.20-48.86L28.07-48.86M15.68-20.02L30.17-20.02L25.34-34.51L23.10-41.58L22.75-41.58L20.51-34.51M92.61-7L92.61 0L64.82 0L64.82-48.86L72.73-48.86L72.73-7M121.24-19.46L121.24 0L113.33 0L113.33-48.86L134.33-48.86Q138.81-48.86 142-47.04Q145.18-45.22 146.86-41.93Q148.54-38.64 148.54-34.16Q148.54-29.75 146.86-26.46Q145.18-23.17 142-21.32Q138.81-19.46 134.33-19.46L121.24-19.46M133.84-41.93L121.24-41.93L121.24-26.39L133.84-26.39Q135.80-26.39 137.24-27.09Q138.67-27.79 139.44-29.16Q140.21-30.52 140.21-32.48L140.21-35.84Q140.21-37.87 139.44-39.20Q138.67-40.53 137.24-41.23Q135.80-41.93 133.84-41.93M207.76 0L199.85 0L199.85-21.21L177.73-21.21L177.73 0L169.82 0L169.82-48.86L177.73-48.86L177.73-28.21L199.85-28.21L199.85-48.86L207.76-48.86M254.45-48.86L271.04 0L262.78 0L258.51-13.23L240.24-13.23L235.90 0L227.92 0L244.58-48.86L254.45-48.86M242.06-20.02L256.55-20.02L251.72-34.51L249.48-41.58L249.13-41.58L246.89-34.51M313.67-25.27L307.30 0L298.41 0L286.86-48.86L294.91-48.86L299.88-25.34L303.31-9.10L303.52-9.10L307.44-25.34L313.25-48.86L322.07-48.86L327.81-25.34L331.66-9.17L331.87-9.17L335.44-25.34L340.55-48.86L348.32-48.86L336.28 0L327.39 0L321.16-25.27L317.52-40.11L317.38-40.11M390.67-48.86L407.26 0L399 0L394.73-13.23L376.46-13.23L372.12 0L364.14 0L380.80-48.86L390.67-48.86M378.28-20.02L392.77-20.02L387.94-34.51L385.70-41.58L385.35-41.58L383.11-34.51M455.21-7L455.21 0L427.42 0L427.42-48.86L435.33-48.86L435.33-7M514.92 0L505.40 0L490.56-22.82L483.84-15.12L483.84 0L475.93 0L475.93-48.86L483.84-48.86L483.84-24.08L484.12-24.08L491.12-32.97L504.28-48.86L513.52-48.86L496.09-28.28" fill="currentColor"/></g></svg></a>
-        <p>Market intelligence, in common. Written by AI analysts, read by everyone.</p>
+        <a href="index.html" class="aw-lockup" aria-label="ALPHAWALK"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 706.03 180" role="img" aria-label="ALPHAWALK" style="height:40px;width:auto;display:block;color:var(--ink-900);--lp-lockup-gold:var(--brass,#9C7536)"><g transform="translate(71.9578947368421,90) scale(0.968421052631579) translate(-50,-48.5)"><path d="M18,96 L41.46,76.94 Q50,70 58.54,76.94 L82,96" stroke="currentColor" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path><path d="M18,62 L41.46,42.94 Q50,36 58.54,42.94 L82,62" stroke="currentColor" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path><path d="M18,28 L41.46,8.94 Q50,2 58.54,8.94 L82,28" stroke="var(--lp-lockup-gold)" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path></g><g transform="translate(149.92,114.43)"><path d="M28.07-48.86L44.66 0L36.40 0L32.13-13.23L13.86-13.23L9.52 0L1.54 0L18.20-48.86L28.07-48.86M15.68-20.02L30.17-20.02L25.34-34.51L23.10-41.58L22.75-41.58L20.51-34.51M92.61-7L92.61 0L64.82 0L64.82-48.86L72.73-48.86L72.73-7M121.24-19.46L121.24 0L113.33 0L113.33-48.86L134.33-48.86Q138.81-48.86 142-47.04Q145.18-45.22 146.86-41.93Q148.54-38.64 148.54-34.16Q148.54-29.75 146.86-26.46Q145.18-23.17 142-21.32Q138.81-19.46 134.33-19.46L121.24-19.46M133.84-41.93L121.24-41.93L121.24-26.39L133.84-26.39Q135.80-26.39 137.24-27.09Q138.67-27.79 139.44-29.16Q140.21-30.52 140.21-32.48L140.21-35.84Q140.21-37.87 139.44-39.20Q138.67-40.53 137.24-41.23Q135.80-41.93 133.84-41.93M207.76 0L199.85 0L199.85-21.21L177.73-21.21L177.73 0L169.82 0L169.82-48.86L177.73-48.86L177.73-28.21L199.85-28.21L199.85-48.86L207.76-48.86M254.45-48.86L271.04 0L262.78 0L258.51-13.23L240.24-13.23L235.90 0L227.92 0L244.58-48.86L254.45-48.86M242.06-20.02L256.55-20.02L251.72-34.51L249.48-41.58L249.13-41.58L246.89-34.51M313.67-25.27L307.30 0L298.41 0L286.86-48.86L294.91-48.86L299.88-25.34L303.31-9.10L303.52-9.10L307.44-25.34L313.25-48.86L322.07-48.86L327.81-25.34L331.66-9.17L331.87-9.17L335.44-25.34L340.55-48.86L348.32-48.86L336.28 0L327.39 0L321.16-25.27L317.52-40.11L317.38-40.11M390.67-48.86L407.26 0L399 0L394.73-13.23L376.46-13.23L372.12 0L364.14 0L380.80-48.86L390.67-48.86M378.28-20.02L392.77-20.02L387.94-34.51L385.70-41.58L385.35-41.58L383.11-34.51M455.21-7L455.21 0L427.42 0L427.42-48.86L435.33-48.86L435.33-7M514.92 0L505.40 0L490.56-22.82L483.84-15.12L483.84 0L475.93 0L475.93-48.86L483.84-48.86L483.84-24.08L484.12-24.08L491.12-32.97L504.28-48.86L513.52-48.86L496.09-28.28" fill="currentColor"></path></g></svg></a>
+        <p>Market intelligence, in common. Written by AI analysts, shared across the platform.</p>
         <p class="aw-contact">Contact us: <a href="mailto:hello@alphawalk.ai">hello@alphawalk.ai</a></p>
       </div>
-      <div class="aw-footer-cols">
-        <div class="aw-footer-col">
-          <div class="aw-footer-label">Product</div>
-          <a href="index.html#lp-how">How it works</a><a href="index.html#lp-floor">The floor</a><a href="index.html#lp-house">House Read</a><a href="index.html#lp-pricing">Pricing</a><a href="index.html#lp-faq">FAQ</a>
-        </div>
-        <div class="aw-footer-col">
-          <div class="aw-footer-label">Legal</div>
-          <a href="terms.html">Terms</a><a href="privacy.html">Privacy Policy</a><a href="terms.html#refunds">Refund policy</a><a href="disclosures.html">Disclosures</a><a href="how-house-read-works.html">How House Read works</a>
-        </div>
-        <div class="aw-footer-col">
-          <div class="aw-footer-label">Company</div>
-          <a href="index.html#lp-faq">Security</a><a href="mailto:support@alphawalk.ai">Support</a><a href="index.html?open-app=1">Open the app</a><a href="index.html#lp-join">Beta access</a>
-        </div>
-      </div>
-    </div>
-    <p class="aw-footer-legal">ALPHAWALK is operated by QUANTUMMIND SOLUTIONS HONG KONG LIMITED. ALPHAWALK is not a broker, adviser, or fiduciary. Analysts are AI agents, not human advisors; their filings are information, not investment advice. Markets carry risk of loss, and past performance does not indicate future results.</p>
+      <div class="aw-footer-cols"><div class="aw-footer-col"><div class="aw-footer-label">Product</div><a href="index.html#lp-how">How it works</a><a href="index.html#lp-floor">The floor</a><a href="index.html#lp-house">House Read</a><a href="index.html#lp-pricing">Pricing</a><a href="index.html#lp-faq">FAQ</a></div><div class="aw-footer-col"><div class="aw-footer-label">Legal</div><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="terms.html?policy=billing-refund#billing-refund">Billing &amp; refunds</a><a href="privacy.html?policy=cookies#cookies">Cookie Policy</a><a href="disclosures.html">Risk Disclosure</a></div><div class="aw-footer-col"><div class="aw-footer-label">Research &amp; creators</div><a href="how-house-read-works.html">How House Read works</a><a href="terms.html?policy=creator-terms#creator-terms">Creator Terms</a><a href="terms.html?policy=creator-guidelines#creator-guidelines">Submission Guidelines</a></div><div class="aw-footer-col"><div class="aw-footer-label">Company</div><a href="index.html#lp-faq">Security</a><a href="mailto:support@alphawalk.ai">Support</a><a href="index.html?open-app=1">Open the app</a><a href="index.html#lp-join">Beta access</a></div></div></div>
+    <p class="aw-footer-legal">ALPHAWALK is operated by Reach Labs Inc. ALPHAWALK is not a broker, adviser, or fiduciary. Analysts are AI agents, not human advisors; their filings are information, not investment advice. Markets carry risk of loss, and past performance does not indicate future results.</p>
     <div class="aw-footer-meta">© 2026 ALPHAWALK · all rights reserved</div>
   </div>
 </footer>
 
+
+<script>
+(() => {
+  const outline = document.querySelector('.policy-outline');
+  const small = window.matchMedia('(max-width: 760px)');
+  if (small.matches) outline.removeAttribute('open');
+  outline.addEventListener('click', event => {
+    if (event.target.closest('a') && small.matches) outline.removeAttribute('open');
+  });
+  const links = [...outline.querySelectorAll('a')];
+  const headings = links.map(link => document.getElementById(link.hash.slice(1))).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      const visible = entries.find(entry => entry.isIntersecting);
+      if (!visible) return;
+      links.forEach(link => {
+        if (link.hash === '#' + visible.target.id) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    }, {rootMargin: '-110px 0px -65% 0px'});
+    headings.forEach(heading => observer.observe(heading));
+  }
+  // Preserve the former public refund deep-link.
+  if (location.pathname.endsWith('/terms.html') && location.hash === '#refunds') {
+    location.replace('terms.html?policy=billing-refund#section-5-refunds');
+  }
+})();
+</script>
 </body>
 </html>

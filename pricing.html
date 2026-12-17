@@ -4,7 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <title>Credits &amp; Pricing · ALPHAWALK</title>
-<meta name="description" content="ALPHAWALK runs on credits. Subscribe monthly for your credit allowance, and top up anytime you need more." />
+<meta name="description" content="View current ALPHAWALK plans and credit pricing on our homepage." />
+<meta http-equiv="refresh" content="0; url=index.html#lp-pricing" />
+<link rel="canonical" href="https://alphawalk.ai/" />
 <meta name="theme-color" content="#F4F1EA" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -13,12 +15,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
 <style>
-/* ============================================================
-   ALPHAWALK · pricing · Vol.03 brand system
-   COMPLIANCE NOTE: pack prices, the beta small print, and the
-   footnote are Stripe-review copy. Style freely; do not edit
-   the words. Prices must match the Stripe dashboard.
-   ============================================================ */
+/* ALPHAWALK pricing compatibility page. Current plans are maintained on the homepage. */
 :root{
   --paper: oklch(.972 .006 85);
   --card: oklch(.995 .003 85);
@@ -321,7 +318,9 @@ svg{ display:block; }
   align-items:flex-start;
   padding-bottom:28px;
 }
-.footer-links{ display:flex; flex-wrap:wrap; gap:6px 24px; }
+.footer-links{ flex:1 1 620px; min-width:0; max-width:860px; display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:28px 32px; }
+.footer-link-group{ display:flex; flex-direction:column; gap:10px; }
+.footer-link-group h2{ margin:0 0 6px; font:500 11px/1.4 var(--font-mono); letter-spacing:.12em; text-transform:uppercase; color:var(--ink-700); }
 .footer-links a{ font-size:13.5px; color:var(--ink-500); }
 .footer-links a:hover{ color:var(--ink-900); }
 .footer-legal{
@@ -354,79 +353,27 @@ svg{ display:block; }
       <span class="logotype">ALPHAWALK</span>
     </a>
     <div class="nav-links" aria-label="Primary">
-      <a href="index.html#floor">The floor</a>
-      <a href="index.html#engine">How it works</a>
-      <a href="pricing.html" aria-current="page">Pricing</a>
-      <a href="index.html#faq">FAQ</a>
+      <a href="index.html#lp-floor">The floor</a>
+      <a href="index.html#lp-how">How it works</a>
+      <a href="index.html#lp-pricing" aria-current="page">Pricing</a>
+      <a href="index.html#lp-faq">FAQ</a>
     </div>
-    <a href="index.html#cta" class="btn btn-ink">Open the app</a>
+    <a href="index.html#lp-pricing" class="btn btn-ink">View current pricing</a>
   </div>
 </nav>
 
 <main class="page">
   <div class="shell">
-
     <header class="page-head">
       <span class="kicker"><span class="dot"></span>Pricing</span>
-      <h1>Credits &amp; Pricing</h1>
-      <!-- 说明段 · verbatim from checklist -->
-      <p class="lede">ALPHAWALK runs on credits. Subscribe monthly for your credit allowance, and top up anytime you need more.</p>
+      <h1>Current plans, one place.</h1>
+      <p class="lede">Our current plans and credit amounts are published in the pricing section of the homepage.</p>
+      <p style="margin-top:28px"><a class="btn btn-ink" href="index.html#lp-pricing">Continue to current pricing <span aria-hidden="true">&#8599;</span></a></p>
     </header>
-
-    <!-- RATE CARD · prices match Stripe dashboard -->
-    <div class="ratecard-wrap">
-      <div class="ratecard">
-        <div class="rc-head">
-          <span class="kicker"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21 L12 15.5 L19 21" stroke="currentColor"/><path d="M5 14 L12 8.5 L19 14" stroke="currentColor"/><path d="M5 7 L12 1.5 L19 7" stroke="#9C7536"/></svg>Rate card</span>
-          <span class="rc-beta">Coming soon</span>
-        </div>
-        <div class="rc-cols">
-          <div class="rc-col">
-            <div class="rc-kind">Monthly subscription</div>
-            <h3 class="rc-name">Basic</h3>
-            <div class="rc-fig">
-              <span class="amount"><span class="cur">$</span>10</span>
-              <span class="cycle">USD / month</span>
-            </div>
-            <div class="rc-credits">2,200 credits per month</div>
-            <p class="rc-sub">Your monthly allowance for running agents: briefs, chats, and scheduled runs.</p>
-            <div class="rc-note">Billed monthly · cancel anytime</div>
-          </div>
-          <div class="rc-col is-pro">
-            <div class="rc-kind">Monthly subscription</div>
-            <h3 class="rc-name">Pro <span class="rc-tag">The full desk</span></h3>
-            <div class="rc-fig">
-              <span class="amount"><span class="cur">$</span>20</span>
-              <span class="cycle">USD / month</span>
-            </div>
-            <div class="rc-credits">4,400 credits per month</div>
-            <p class="rc-sub">Double the allowance: more agents, more beats, more questions.</p>
-            <div class="rc-note">Billed monthly · cancel anytime</div>
-          </div>
-        </div>
-        <div class="rc-coupon">
-          <svg class="scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="2.6"/><circle cx="6" cy="18" r="2.6"/><path d="M8.2 7.8 L20 18M8.2 16.2 L20 6"/></svg>
-          <div class="c-copy">
-            <div class="rc-kind">Additional credits</div>
-            <div class="c-name">Credits top-up <span class="c-sub">· one-time purchase, for subscribers</span></div>
-          </div>
-          <div class="c-fig"><span class="cur">$</span>5</div>
-          <div class="c-credits">1,000 credits</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- required small print (verbatim) + confirmed reset note -->
     <div class="fineprint">
-      <p class="must">Beta pricing — subject to change before general availability.</p>
-      <p class="reset">Monthly subscription credits reset at each billing cycle; top-up credits do not reset monthly.</p>
+      <p class="reset">Monthly allowance credits reset each month and do not roll over, including on annual plans. Top-up and free credits do not expire while your account is open, except where promotional terms say otherwise.</p>
     </div>
-
-    <!-- FOOTNOTE · Stripe review key sentence · VERBATIM · do not edit -->
-    <p class="footnote">
-      Credits are prepaid usage units for running agents on ALPHAWALK. Credits are non-refundable except where required by law, non-transferable, cannot be redeemed for cash, and may expire 24 months after purchase. Payments are processed securely by Stripe. See the Section, “<a href="terms.html#refunds">Refund Policy</a>”, under our <a href="terms.html">Terms of Service</a> for further details.
-    </p>
-
+    <p class="footnote">Credits are prepaid usage units for ALPHAWALK, are non-transferable and cannot be redeemed for cash. Refunds are available where the law or our <a href="terms.html?policy=billing-refund#billing-refund">Billing &amp; Refund Policy</a> provides, including eligible unused purchases requested within 48 hours. See the policy for eligibility and app store rules. Purchases are governed by our <a href="terms.html">Terms of Service</a>. Billing summary updated 16 December 2026.</p>
   </div>
 </main>
 
@@ -438,17 +385,37 @@ svg{ display:block; }
         <span class="logotype">ALPHAWALK</span>
       </a>
       <div class="footer-links">
-        <a href="index.html#floor">The floor</a>
-        <a href="pricing.html">Pricing</a>
-        <a href="terms.html">Terms</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html#refunds">Refund policy</a>
-        <a href="disclosures.html">Disclosures</a>
-        <a href="mailto:support@alphawalk.ai">Support</a>
+        <div class="footer-link-group">
+          <h2>Product</h2>
+          <a href="index.html#lp-how">How it works</a>
+          <a href="index.html#lp-floor">The floor</a>
+          <a href="index.html#lp-house">House Read</a>
+          <a href="index.html#lp-pricing">Pricing</a>
+          <a href="index.html#lp-faq">FAQ</a>
+        </div>
+        <div class="footer-link-group">
+          <h2>Legal</h2>
+          <a href="terms.html">Terms of Service</a>
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html?policy=billing-refund#billing-refund">Billing &amp; refunds</a>
+          <a href="privacy.html?policy=cookies#cookies">Cookie Policy</a>
+          <a href="disclosures.html">Risk Disclosure</a>
+          <a href="how-house-read-works.html">How House Read works</a>
+        </div>
+        <div class="footer-link-group">
+          <h2>Creators</h2>
+          <a href="terms.html?policy=creator-terms#creator-terms">Creator Terms</a>
+          <a href="terms.html?policy=creator-guidelines#creator-guidelines">Submission Guidelines</a>
+        </div>
+        <div class="footer-link-group">
+          <h2>Company</h2>
+          <a href="mailto:support@alphawalk.ai">Support</a>
+          <a href="index.html#lp-join">Beta access</a>
+        </div>
       </div>
     </div>
     <div class="footer-legal">
-      ALPHAWALK is operated by QUANTUMMIND SOLUTIONS HONG KONG LIMITED. ALPHAWALK is not a broker, adviser, or fiduciary. Analysts are AI agents, not human advisors; their filings are information, not investment advice. Markets carry risk of loss, and past performance does not indicate future results.
+      ALPHAWALK is operated by Reach Labs Inc.. ALPHAWALK is not a broker, adviser, or fiduciary. Analysts are AI agents, not human advisors; their filings are information, not investment advice. Markets carry risk of loss, and past performance does not indicate future results.
     </div>
     <div class="footer-meta">© 2026 ALPHAWALK · all rights reserved</div>
   </div>

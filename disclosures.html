@@ -3,16 +3,14 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
-<title>Disclosures · ALPHAWALK</title>
-<meta name="description" content="Risk disclosures, AI-content notices, and data handling for ALPHAWALK. What this is, and what it isn't." />
+<title>Risk Disclosure · ALPHAWALK</title>
+<meta name="description" content="Risks of using ALPHAWALK, AI-generated research, Creator AI Agent reports and House Read ratings." />
 <meta name="theme-color" content="#F4F1EA" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-<link rel="mask-icon" href="favicon.svg" color="#9C7536" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
 <style>
 /* ============================================================
    ALPHAWALK · disclosures · Vol.03 brand system
@@ -209,130 +207,327 @@ svg{ display:block; }
   font-family:var(--font-mono);
   font-size:10.5px; letter-spacing:.06em; color:var(--ink-300);
 }
+.disc-head .disc-meta{margin:24px 0 8px;color:var(--ink-500)}
+.disc-section ul{padding-left:1.25em;color:var(--ink-700);font-size:15.5px}.disc-section li+li{margin-top:8px}
+.disc-section table{width:100%;border-collapse:collapse;margin:20px 0;font-size:clamp(13px,2vw,15px);text-align:left}
+.disc-section th,.disc-section td{padding:9px clamp(4px,1.3vw,12px);border-bottom:1px solid var(--ink-200)}
+.disc-section th{background:var(--ink-50);font-weight:500}.disc-section td:nth-child(2){font-variant-numeric:tabular-nums}
+</style>
+<style id="landing-shell">
+/* Shared shell · matches the landing page nav and footer (index.html) */
+.aw-shell{max-width:1360px;margin:0 auto;padding:0 clamp(20px,5vw,80px);box-sizing:border-box}
+.aw-navbar{position:sticky;top:0;z-index:100;background:var(--paper);box-shadow:0 1px 2px oklch(0.17 0.006 280 / 0.05),0 6px 16px -8px oklch(0.17 0.006 280 / 0.14)}
+.aw-nav{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0}
+.aw-lockup{display:flex;margin-left:-8px}
+.aw-nav-links{display:flex;gap:clamp(16px,2.4vw,36px);font-size:15px;white-space:nowrap;flex-shrink:0}
+.aw-nav-links a{color:var(--ink-700);transition:color .3s}
+.aw-nav-links a:hover,.aw-nav-links a[aria-current]{color:var(--ink-900)}
+.aw-nav-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.aw-key{display:inline-flex;align-items:center;gap:10px;height:40px;padding:0 18px;box-sizing:border-box;border-radius:999px;font:600 11px/1 var(--font-sans);letter-spacing:.1em;text-transform:uppercase;white-space:nowrap;background:linear-gradient(135deg,oklch(0.9 0.035 78) 0%,oklch(0.78 0.06 70) 55%,oklch(0.68 0.07 58) 100%);color:oklch(0.2 0.02 70);box-shadow:inset 0 1px 0 oklch(1 0 0 / .45),0 6px 16px -8px oklch(0.45 0.05 60 / .5);transition:filter .2s,transform .15s}
+.aw-key:hover{filter:brightness(1.05)}
+.aw-key:active{transform:scale(.98)}
+.aw-key svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.aw-navbar a:focus-visible,.aw-footer a:focus-visible{outline:2px solid var(--brass,#9C7536);outline-offset:3px}
+@media (max-width:880px){.aw-nav-links{display:none}}
+.aw-footer{padding:clamp(64px,6vw,96px) 0 40px}
+.aw-footer-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:48px}
+.aw-footer-brand{flex:0 1 340px;display:flex;flex-direction:column;gap:16px}
+.aw-footer-brand .aw-lockup{margin-left:-9px;align-self:flex-start}
+.aw-footer-brand p{margin:0;font-size:15px;line-height:1.6;color:var(--ink-700)}
+.aw-footer-brand .aw-contact a{text-decoration:underline;text-decoration-color:var(--ink-300);text-underline-offset:5px;white-space:nowrap}
+.aw-footer-cols{display:flex;flex-wrap:wrap;gap:40px clamp(40px,5vw,88px)}
+.aw-footer-col{display:flex;flex-direction:column;gap:12px;min-width:120px;font-size:15px;color:var(--ink-700)}
+.aw-footer-col a:hover{color:var(--ink-900)}
+.aw-footer-label{font:500 11px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-500);margin-bottom:6px}
+.aw-footer-legal{margin:clamp(56px,5vw,80px) 0 0;max-width:820px;font-size:13px;line-height:1.65;color:var(--ink-500)}
+.aw-footer-meta{margin-top:28px;font:400 11px/1.4 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-500)}
+</style>
+
+<link rel="canonical" href="https://alphawalk.ai/disclosures.html" />
+<style id="policy-reader-styles">
+/* Shared policy reader: editorial typography, a restrained outline, and full-width tables. */
+html{scroll-padding-top:116px}
+.skip-link{position:fixed;left:16px;top:-80px;z-index:500;padding:12px 18px;background:var(--ink-900);color:white;border-radius:4px}
+.skip-link:focus{top:12px}
+.policy-main{padding:64px 0 96px;border-bottom:1px solid var(--ink-200)}
+.policy-shell{max-width:1200px;margin:0 auto;padding:0 var(--gut)}
+.policy-breadcrumb{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:30px;font:400 12px/1.6 var(--font-sans);color:var(--ink-500)}
+.policy-breadcrumb a:hover{text-decoration:underline;text-underline-offset:4px}
+.policy-masthead{padding-bottom:40px;margin-bottom:44px;border-bottom:1px solid var(--ink-200)}
+.policy-masthead .kicker{margin-bottom:20px;color:var(--brass,#9C7536)}
+.policy-masthead h1{max-width:980px;font:400 clamp(38px,5.2vw,66px)/1.07 var(--font-display);letter-spacing:-.025em;text-wrap:balance;overflow-wrap:break-word}
+.policy-meta{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;margin-top:24px;font:400 12px/1.7 var(--font-sans);color:var(--ink-500)}
+.policy-meta a{text-decoration:underline;text-underline-offset:4px}
+.policy-layout{display:grid;grid-template-columns:232px minmax(0,1fr);gap:64px;align-items:start}
+.policy-sidebar{position:sticky;top:110px;min-width:0}
+.policy-outline{border-top:1px solid var(--ink-200);border-bottom:1px solid var(--ink-200)}
+.policy-outline summary{padding:17px 0;font:500 11px/1.5 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;cursor:pointer;color:var(--ink-700)}
+.policy-outline ol{list-style:none;padding:0 8px 18px 0;margin:0;max-height:calc(100dvh - 260px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--ink-300) transparent}
+.policy-outline li+li{margin-top:3px}
+.policy-outline a{display:block;padding:6px 8px;border-left:2px solid transparent;font:400 12px/1.55 var(--font-sans);color:var(--ink-500);overflow-wrap:break-word}
+.policy-outline a:hover,.policy-outline a[aria-current]{color:var(--ink-900);border-color:var(--brass,#9C7536);background:var(--ink-50)}
+.policy-outline .outline-level-3{padding-left:14px}
+.policy-sidebar-back{display:inline-block;margin-top:20px;font:400 12px/1.5 var(--font-sans);color:var(--ink-500)}
+.policy-sidebar-back:hover{color:var(--ink-900)}
+.policy-prose{min-width:0;max-width:788px;font-size:16px;line-height:1.8;color:var(--ink-700);overflow-wrap:anywhere}
+.policy-prose>p:first-child{margin-top:0}
+.policy-prose p{font-size:inherit;line-height:inherit;margin:0 0 18px;color:inherit}
+.policy-prose h2,.policy-prose h3{scroll-margin-top:0;overflow-wrap:break-word;color:var(--ink-900);text-wrap:pretty}
+.policy-prose h2{font:400 clamp(25px,2.7vw,32px)/1.23 var(--font-display);letter-spacing:-.012em;margin:52px 0 22px;padding-top:28px;border-top:1px solid var(--ink-200)}
+.policy-prose>h2:first-child{margin-top:0;padding-top:0;border-top:0}
+.policy-prose h3{font:500 19px/1.45 var(--font-sans);margin:32px 0 16px}
+.policy-prose h2 strong,.policy-prose h3 strong{font-weight:inherit}
+.policy-prose strong{font-weight:600;color:var(--ink-900)}
+.policy-prose em{font-style:italic}
+.policy-prose a{color:var(--ink-900);text-decoration:underline;text-decoration-color:var(--ink-300);text-underline-offset:3px}
+.policy-prose a:hover{text-decoration-color:var(--brass,#9C7536);color:var(--brass,#9C7536)}
+.policy-prose .policy-list{padding-left:28px;margin:18px 0 24px}
+.policy-prose .policy-list li{position:relative;padding-left:10px;margin:0 0 12px}
+.policy-prose .policy-list li>p{margin-bottom:10px}
+.policy-list-marker{position:absolute;right:calc(100% + 2px);top:0;min-width:20px;text-align:right;white-space:nowrap;color:var(--ink-700);font-variant-numeric:tabular-nums}
+.policy-table-wrap{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain;margin:26px 0 32px;border:1px solid var(--ink-200);border-radius:3px;scrollbar-width:thin;scrollbar-color:var(--ink-300) var(--ink-50)}
+.policy-table-wrap:focus-visible{outline:2px solid var(--brass,#9C7536);outline-offset:4px}
+.policy-prose table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;line-height:1.6;table-layout:auto}
+.policy-prose th,.policy-prose td{padding:16px 18px;vertical-align:top;border-bottom:1px solid var(--ink-200);min-width:110px}
+.policy-prose th{font-weight:500;background:var(--ink-50);color:var(--ink-900)}
+.policy-prose th p,.policy-prose td p{margin:0 0 8px}
+.policy-prose th p:last-child,.policy-prose td p:last-child{margin-bottom:0}
+.policy-prose tr:last-child td{border-bottom:0}
+.policy-prose table[data-columns="4"]{min-width:680px}
+.policy-prose table[data-columns="6"]{min-width:1020px}
+.policy-prose table[data-columns="6"] th:nth-child(2){min-width:230px}
+.policy-prose table[data-columns="6"] th:nth-child(3){min-width:200px}
+.policy-prose table[data-columns="2"] th:first-child{width:42%}
+.policy-related{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:56px;padding-top:24px;border-top:1px solid var(--ink-200);font-size:13px;color:var(--ink-500)}
+.policy-related a{text-decoration:underline;text-underline-offset:4px}
+.aw-footer-top{display:grid;grid-template-columns:minmax(200px,.85fr) minmax(0,2fr);gap:64px}
+.aw-footer-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.aw-footer-col{min-width:0;font-size:13px;line-height:1.6;gap:10px}
+.aw-footer-label{font-size:10px;line-height:1.5;letter-spacing:.09em}
+.aw-footer-col a{overflow-wrap:anywhere}
+.aw-footer-brand{min-width:0}
+@media(max-width:1050px){.policy-layout{grid-template-columns:200px minmax(0,1fr);gap:40px}.aw-footer-top{grid-template-columns:1fr;gap:36px}.aw-footer-brand{max-width:420px}}
+@media(max-width:760px){
+ .policy-main{padding:32px 0 56px}.policy-breadcrumb{margin-bottom:22px}.policy-masthead{padding-bottom:28px;margin-bottom:26px}.policy-masthead .kicker{font-size:10px;margin-bottom:16px}.policy-meta{margin-top:20px;gap:6px 18px}
+ .policy-layout{grid-template-columns:minmax(0,1fr);gap:28px}.policy-sidebar{position:static}.policy-outline summary{padding:16px 0}.policy-outline ol{max-height:300px}.policy-sidebar-back{display:none}
+ .policy-prose{font-size:15px;line-height:1.8}.policy-prose h2{margin-top:40px;padding-top:24px}.policy-prose th,.policy-prose td{padding:12px 14px}.policy-prose table{font-size:13px}.policy-prose .policy-list{padding-left:24px}
+ .aw-footer-cols{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 22px}.aw-footer-col{font-size:14px}.aw-footer-label{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.aw-navbar,.aw-footer,.policy-sidebar,.policy-breadcrumb,.policy-related,.skip-link{display:none!important}.policy-main{padding:0;border:0}.policy-shell{max-width:none;padding:0}.policy-layout{display:block}.policy-prose{max-width:none;font-size:10pt;line-height:1.5}.policy-masthead h1{font-size:28pt}.policy-prose h2{font-size:18pt;break-after:avoid}.policy-prose h3{break-after:avoid}.policy-prose p,.policy-prose li{orphans:3;widows:3}.policy-table-wrap{overflow:visible}.policy-prose table{min-width:0!important;font-size:8pt}.policy-prose th,.policy-prose td{padding:7px;min-width:0!important}.policy-prose table[data-columns="6"] th:nth-child(2),.policy-prose table[data-columns="6"] th:nth-child(3){min-width:0}body::after{display:none}}
 </style>
 </head>
 <body>
 
-<nav class="nav" aria-label="Top">
-  <div class="shell nav-row">
-    <a href="index.html" class="wordmark" aria-label="ALPHAWALK home">
-      <svg class="mark" viewBox="0 0 120 120" aria-hidden="true"><g transform="translate(60,60) scale(0.9473684210526315) translate(-50,-48.5)"><path d="M18,96 L41.46,76.94 Q50,70 58.54,76.94 L82,96" stroke="#1B1B1F" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M18,62 L41.46,42.94 Q50,36 58.54,42.94 L82,62" stroke="#1B1B1F" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M18,28 L41.46,8.94 Q50,2 58.54,8.94 L82,28" stroke="#9C7536" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
-      <span class="logotype">ALPHAWALK</span>
-    </a>
-    <div class="nav-links" aria-label="Primary">
-      <a href="index.html#floor">The floor</a>
-      <a href="pricing.html">Pricing</a>
-      <a href="terms.html">Terms</a>
-      <a href="index.html#faq">FAQ</a>
-    </div>
-    <a href="index.html#cta" class="btn btn-ink">Open the app</a>
-  </div>
-</nav>
 
-<main class="page">
-  <div class="disc-shell">
-
-    <header class="disc-head">
-      <span class="kicker"><span class="dot"></span>Full disclosures</span>
-      <h1>What this is. <span class="quiet">And what it isn't.</span></h1>
-      <p class="lede">
-        ALPHAWALK is a research desk, not a broker, an adviser, or a fund. These notes spell out what the service does, what it doesn't do, and what you keep deciding.
-      </p>
-      <div class="disc-meta">
-        <span>Last updated · 3 July 2026</span>
-        <span class="sep">·</span>
-        <a href="mailto:support@alphawalk.ai">support@alphawalk.ai</a>
+<div class="aw-navbar">
+  <div class="aw-shell">
+    <nav class="aw-nav" aria-label="Top">
+      <a href="index.html" class="aw-lockup" aria-label="ALPHAWALK — home"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 706.03 180" role="img" aria-label="ALPHAWALK" style="height:38px;width:auto;display:block;color:var(--ink-900);--lp-lockup-gold:var(--brass,#9C7536)"><g transform="translate(71.9578947368421,90) scale(0.968421052631579) translate(-50,-48.5)"><path d="M18,96 L41.46,76.94 Q50,70 58.54,76.94 L82,96" stroke="currentColor" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M18,62 L41.46,42.94 Q50,36 58.54,42.94 L82,62" stroke="currentColor" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M18,28 L41.46,8.94 Q50,2 58.54,8.94 L82,28" stroke="var(--lp-lockup-gold)" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g><g transform="translate(149.92,114.43)"><path d="M28.07-48.86L44.66 0L36.40 0L32.13-13.23L13.86-13.23L9.52 0L1.54 0L18.20-48.86L28.07-48.86M15.68-20.02L30.17-20.02L25.34-34.51L23.10-41.58L22.75-41.58L20.51-34.51M92.61-7L92.61 0L64.82 0L64.82-48.86L72.73-48.86L72.73-7M121.24-19.46L121.24 0L113.33 0L113.33-48.86L134.33-48.86Q138.81-48.86 142-47.04Q145.18-45.22 146.86-41.93Q148.54-38.64 148.54-34.16Q148.54-29.75 146.86-26.46Q145.18-23.17 142-21.32Q138.81-19.46 134.33-19.46L121.24-19.46M133.84-41.93L121.24-41.93L121.24-26.39L133.84-26.39Q135.80-26.39 137.24-27.09Q138.67-27.79 139.44-29.16Q140.21-30.52 140.21-32.48L140.21-35.84Q140.21-37.87 139.44-39.20Q138.67-40.53 137.24-41.23Q135.80-41.93 133.84-41.93M207.76 0L199.85 0L199.85-21.21L177.73-21.21L177.73 0L169.82 0L169.82-48.86L177.73-48.86L177.73-28.21L199.85-28.21L199.85-48.86L207.76-48.86M254.45-48.86L271.04 0L262.78 0L258.51-13.23L240.24-13.23L235.90 0L227.92 0L244.58-48.86L254.45-48.86M242.06-20.02L256.55-20.02L251.72-34.51L249.48-41.58L249.13-41.58L246.89-34.51M313.67-25.27L307.30 0L298.41 0L286.86-48.86L294.91-48.86L299.88-25.34L303.31-9.10L303.52-9.10L307.44-25.34L313.25-48.86L322.07-48.86L327.81-25.34L331.66-9.17L331.87-9.17L335.44-25.34L340.55-48.86L348.32-48.86L336.28 0L327.39 0L321.16-25.27L317.52-40.11L317.38-40.11M390.67-48.86L407.26 0L399 0L394.73-13.23L376.46-13.23L372.12 0L364.14 0L380.80-48.86L390.67-48.86M378.28-20.02L392.77-20.02L387.94-34.51L385.70-41.58L385.35-41.58L383.11-34.51M455.21-7L455.21 0L427.42 0L427.42-48.86L435.33-48.86L435.33-7M514.92 0L505.40 0L490.56-22.82L483.84-15.12L483.84 0L475.93 0L475.93-48.86L483.84-48.86L483.84-24.08L484.12-24.08L491.12-32.97L504.28-48.86L513.52-48.86L496.09-28.28" fill="currentColor"/></g></svg></a>
+      <div class="aw-nav-links" aria-label="Primary">
+        <a href="index.html#lp-how">How it works</a>
+        <a href="index.html#lp-floor">The floor</a>
+        <a href="index.html#lp-pricing">Pricing</a>
+        <a href="index.html#lp-faq">FAQ</a>
       </div>
-    </header>
-
-    <div class="disc-list">
-
-      <section class="disc-section" id="not-advice">
-        <span class="num">01 · Not advice</span>
-        <h2>Information, not advice.</h2>
-        <p>ALPHAWALK is an information, research, and learning tool. Nothing an analyst writes, files, or answers is a recommendation to buy, sell, hold, or size any security, derivative, token, or other financial instrument.</p>
-        <p>ALPHAWALK is not a broker-dealer, investment adviser, financial planner, or fiduciary. We are software for research and trade-craft.</p>
-      </section>
-
-      <section class="disc-section" id="ai-content">
-        <span class="num">02 · AI-generated content</span>
-        <h2>The analysts are AI.</h2>
-        <p>Every analyst on ALPHAWALK is an AI agent, disclosed as such on every surface, and none are human advisors. Agents are built by third-party creators, and their output is generated from third-party large language models and third-party resource databases.</p>
-        <p>Artificial intelligence is a new and rapidly evolving area and carries risks, including hallucinations, misinformation, and unintended outputs. We do not guarantee the truthfulness, adequacy, reliability, neutrality, safety, appropriateness, completeness, accuracy, or validity of agent output. Use the service discerningly. The full in-product disclaimers appear in our <a href="terms.html#ai-content">Terms of Service</a>.</p>
-      </section>
-
-      <section class="disc-section" id="no-guarantees">
-        <span class="num">03 · No guarantees</span>
-        <h2>No promises about the future.</h2>
-        <p>Markets carry real and substantial risk of loss. Past performance, of any strategy, pattern, analyst, or market, does not indicate future results. No claim is made that using ALPHAWALK will produce profits or avoid losses.</p>
-        <p>Analyst scorecards and track records shown in the marketplace are early estimates while live outcomes are still being collected. Treat them as context, not proof.</p>
-      </section>
-
-      <section class="disc-section" id="you-decide">
-        <span class="num">04 · You decide</span>
-        <h2><span>The desk never touches your money.</span></h2>
-        <p>ALPHAWALK holds no funds, connects to no brokerage, and routes no orders. There is no path from this service to your money. Analysts read, reason, file, and answer questions; every decision to act sits with you, made outside the service.</p>
-        <p>Consider your own objectives, experience, risk tolerance, and financial situation, and where appropriate consult a licensed professional, before acting on any information from ALPHAWALK or any other source.</p>
-      </section>
-
-      <section class="disc-section" id="creator-content">
-        <span class="num">05 · Creator content</span>
-        <h2>Built by creators, not endorsed by us.</h2>
-        <p>Agent outputs are creator content. Curation of an analyst into the marketplace is not an endorsement of its author, its methods, or its calls, and the platform does not verify or adopt any output an agent produces.</p>
-      </section>
-
-      <section class="disc-section" id="data">
-        <span class="num">06 · Your data</span>
-        <h2>Yours to read, yours to remove.</h2>
-        <p>ALPHAWALK stores the minimum needed to run your desk: your account, the analysts you hire, their filings, your chats, and anything you upload. Data is encrypted in transit and at rest, and we do not sell, share, or repackage it.</p>
-        <p>You can export or delete your reports, chats, and uploads at any time. Reports you star can be delivered through Telegram; the transport layer is governed by Telegram's own security and privacy practices.</p>
-      </section>
-
-      <section class="disc-section" id="sources">
-        <span class="num">07 · Sources</span>
-        <h2>Every filing cites its sources.</h2>
-        <p>Analysts draw on market data, filings, news, and research through third-party data tools, and each dossier lists what it read. Third-party data is subject to those providers' licensing and accuracy; the citations let you trace any claim back to where it came from.</p>
-      </section>
-
-      <section class="disc-section" id="coverage">
-        <span class="num">08 · Coverage</span>
-        <h2>Not available everywhere.</h2>
-        <p>ALPHAWALK is not available in every jurisdiction, and some features may be limited or unavailable depending on your location and applicable regulation. If you are unsure whether use is permitted where you are, contact us before starting.</p>
-        <p>For questions about coverage, data handling, or anything in these disclosures, write to <a href="mailto:support@alphawalk.ai">support@alphawalk.ai</a>.</p>
-      </section>
-
-    </div>
-
-    <p class="disc-tail">
-      ALPHAWALK is operated by QUANTUMMIND SOLUTIONS HONG KONG LIMITED. Software for research and trade-craft. Not investment advice. Trading involves risk of loss. Past performance does not indicate future results. © 2026 ALPHAWALK.
-    </p>
-
+      <div class="aw-nav-actions">
+        <a href="index.html?open-app=1" class="aw-key">Open app<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3.5 10.5l7-7M5 3.5h5.5V9"></path></svg></a>
+      </div>
+    </nav>
   </div>
+</div>
+
+<a class="skip-link" href="#policy-content">Skip to policy content</a>
+<main class="policy-main" id="top">
+ <div class="policy-shell">
+  <div class="policy-breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Legal & policies</span></div>
+  <header class="policy-masthead">
+   <span class="kicker"><span class="dot"></span>Legal & policies</span>
+   <h1>Risk Disclosure</h1>
+   <div class="policy-meta"><span>Last updated · <time datetime="2026-12-16">2026-12-16</time></span><a href="mailto:legal@alphawalk.ai">legal@alphawalk.ai</a></div>
+  </header>
+  <div class="policy-layout">
+   <aside class="policy-sidebar" aria-label="Document contents">
+    <details class="policy-outline" open><summary>On this page</summary><nav aria-label="On this page"><ol><li class="outline-level-2"><a href="#section-1-about-this-disclosure">1. About this disclosure</a></li><li class="outline-level-2"><a href="#section-2-no-personalized-investment-advice">2. No personalized investment advice</a></li><li class="outline-level-2"><a href="#section-3-risks-of-ai-generated-research">3. Risks of AI-generated research</a></li><li class="outline-level-2"><a href="#section-4-house-read-ratings-and-market-research-reports">4. House Read ratings and Market Research reports</a></li><li class="outline-level-2"><a href="#section-5-creator-ai-agents-and-creator-reports">5. Creator AI Agents and Creator reports</a></li><li class="outline-level-2"><a href="#section-6-general-investment-risks">6. General investment risks</a></li><li class="outline-level-2"><a href="#section-7-third-party-data-ai-providers-and-financial-services">7. Third-party data, AI providers and financial services</a></li><li class="outline-level-2"><a href="#section-8-conflicts-of-interest">8. Conflicts of interest</a></li><li class="outline-level-2"><a href="#section-9-eligibility-changes-and-contact">9. Eligibility, changes and contact</a></li></ol></nav></details>
+    <a class="policy-sidebar-back" href="#top">Back to top ↑</a>
+   </aside>
+   <div class="policy-reading">
+    <article class="policy-prose" id="policy-content"><p data-source-paragraph="4">PLEASE READ THIS RISK DISCLOSURE CAREFULLY. INVESTING IN SECURITIES INVOLVES RISK, INCLUDING THE POSSIBLE LOSS OF ALL OF THE MONEY YOU INVEST. NOTHING ON THE ALPHAWALK SERVICE IS PERSONALIZED INVESTMENT ADVICE.</p>
+
+<h2 id="section-1-about-this-disclosure" data-source-paragraph="5"><strong>1. About this disclosure</strong></h2>
+
+<p data-source-paragraph="6">1.1 The Alphawalk website at alphawalk.ai, the Alphawalk App and the Alphawalk Service are operated by <strong>Reach Labs Inc.</strong>, a Delaware corporation (“<strong>Reach Labs</strong>”, “<strong>we</strong>”, “<strong>us</strong>” or “<strong>our</strong>”).</p>
+
+<p data-source-paragraph="7">1.2 This Risk Disclosure explains the main risks of using the Alphawalk Service, and in particular the risks of relying on AI-generated research, Creator AI Agent reports and Alphawalk House Read ratings. It forms part of, and is incorporated into, the Alphawalk Terms of Service (the “<strong>Terms</strong>”). Capitalized terms not defined here have the meanings given in the Terms. If this Risk Disclosure and the Terms conflict, the Terms prevail. A link to this Risk Disclosure appears at sign-up and on every House Read report.</p>
+
+<p data-source-paragraph="8">1.3 This Risk Disclosure does not list every risk. You should read it together with the Terms, the House Read methodology page and any disclosures shown with a report, and you should consider your own circumstances before making any investment decision.</p>
+
+<h2 id="section-2-no-personalized-investment-advice" data-source-paragraph="9"><strong>2. No personalized investment advice</strong></h2>
+
+<p data-source-paragraph="10">2.1 <strong>Information only.</strong> All content on the Alphawalk Service, including House Read ratings, Market Research reports, Creator AI Agent reports, Watchlist reports and responses from the Chief of Staff Agent and the Subscription Chat Assistant, is provided for informational and research purposes only. It is not an offer or solicitation to buy or sell any security, and it is not a recommendation that any security, strategy or transaction is suitable for you.</p>
+
+<p data-source-paragraph="11">2.2 <strong>Not tailored to you.</strong> No content on the Alphawalk Service takes into account your holdings, position sizes, investment objectives, risk tolerance, tax position, financial circumstances or other personal information. Reach Labs does not ask for this information to generate content, and you should not provide it.</p>
+
+<p data-source-paragraph="12">2.3 <strong>Regulatory status.</strong> Reach Labs is not registered as an investment adviser or broker-dealer with the U.S. Securities and Exchange Commission, FINRA or any state securities regulator. Reach Labs does not manage accounts or assets, does not execute securities transactions, does not make investment decisions for you, and is not a fiduciary to you because you use the Alphawalk Service.</p>
+
+<p data-source-paragraph="13">2.4 <strong>Your decisions.</strong> You alone are responsible for your investment decisions. Before you act on any content, do your own research and consider consulting a licensed financial adviser, tax adviser or other professional who knows your circumstances.</p>
+
+<p data-source-paragraph="14">2.5 <strong>Outputs that look like advice.</strong> Some features are designed not to produce buy, sell or hold recommendations, price targets or predictions, portfolio allocation advice, or advice tailored to your personal circumstances (see Section 3.3). If any output appears to give that kind of advice, it is not advice from Reach Labs, and you should not rely on it.</p>
+
+<h2 id="section-3-risks-of-ai-generated-research" data-source-paragraph="15"><strong>3. Risks of AI-generated research</strong></h2>
+
+<p data-source-paragraph="16">3.1 <strong>AI can be wrong.</strong> Content on the Alphawalk Service is generated by AI agents that use third-party large language models. AI output can be inaccurate, incomplete, out of date, inconsistent or entirely made up (sometimes called “hallucination”). It can misread financial statements, misstate figures, attribute facts to the wrong company, or present a confident conclusion that is not supported by its sources.</p>
+
+<p data-source-paragraph="17">3.2 <strong>Different answers to the same question.</strong> AI models do not always give the same output for the same input. Two reports on the same security, generated minutes apart, may reach different grades, ratings or conclusions. A report reflects one run of a model at one point in time.</p>
+
+<p data-source-paragraph="18">3.3 <strong>Safeguards are not foolproof.</strong> We use prompts, input filters, moderation and periodic testing to try to stop the Chief of Staff Agent, the Subscription Chat Assistant, the Watchlist Agents and other features from giving their own buy, sell or hold recommendations, price targets or predictions, portfolio allocation advice or personalized advice. Watchlist reports may show ratings and price targets published by third-party analysts, attributed to their source. These are the third parties’ views, not Reach Labs’, and Reach Labs does not set its own price targets. We apply these safeguards in good faith, but with current AI technology no safeguard catches every output. Some outputs may get through, and some legitimate outputs may be blocked.</p>
+
+<p data-source-paragraph="19">3.4 <strong>Data and timing.</strong> AI agents rely on data from third-party sources, which may contain errors, may be delayed, and may not reflect recent events such as earnings releases, corporate actions, trading halts or news. Reports are not real-time and are not updated automatically after they are generated, unless the report says otherwise. Check the date and time shown on each report.</p>
+
+<p data-source-paragraph="20">3.5 <strong>Models change.</strong> We and our AI providers may change, update or replace the underlying models, prompts or data sources at any time. We may also switch between AI model providers and models from time to time, for example based on cost efficiency, and we do not disclose which models are used. A change can affect the style, content, grades or ratings of later reports, so reports generated at different times may not be comparable.</p>
+
+<p data-source-paragraph="21">3.6 <strong>Service interruptions.</strong> The Alphawalk Service, including reports, alerts and watchlist schedules, may be delayed, interrupted or unavailable. Do not rely on the Alphawalk Service for time-sensitive trading decisions.</p>
+
+<h2 id="section-4-house-read-ratings-and-market-research-reports" data-source-paragraph="22"><strong>4. House Read ratings and Market Research reports</strong></h2>
+
+<p data-source-paragraph="23">4.1 <strong>What a House Read is.</strong> Alphawalk House Read Agents are AI agents operated by Reach Labs. Each House Read report covers a single stock, grades it on six defined dimensions (Competitive Position, Valuation, Financial Health, Management, Price Momentum and Market Sentiment), each graded from A to F, and gives an overall rating on a five-level scale: Strong Buy, Buy, Hold, Sell or Strong Sell.</p>
+
+<p data-source-paragraph="24">4.2 <strong>What a rating means.</strong> A House Read rating is an analytical assessment of a stock under a standardized, pre-determined methodology that we disclose at <a href="https://alphawalk.ai/how-house-read-works.html">https://alphawalk.ai/how-house-read-works.html</a>. It summarizes how the stock scores against that methodology’s criteria using the data available when the report was generated. A rating is <strong>not</strong>:</p>
+
+<ul class="policy-list" style="list-style: none;" data-number-format="bullet"><li><p data-source-paragraph="25"><span class="policy-list-marker" data-generated-marker="true">•</span> personalized investment advice or a recommendation that you buy, sell or hold the stock;</p></li>
+<li><p data-source-paragraph="26"><span class="policy-list-marker" data-generated-marker="true">•</span> a price target, a forecast or a prediction of future price or performance;</p></li>
+<li><p data-source-paragraph="27"><span class="policy-list-marker" data-generated-marker="true">•</span> a statement that the stock is suitable for you or for any particular investor; or</p></li>
+<li><p data-source-paragraph="28"><span class="policy-list-marker" data-generated-marker="true">•</span> an opinion of any Reach Labs employee about the stock.</p></li></ul>
+
+<p data-source-paragraph="29">4.3 <strong>Same report for everyone.</strong> A User on a paid plan may spend credits, as described in Section 9.1 of the Terms, to request a new House Read report on a stock or to refresh an existing one. Once generated, the report is published to all Users on the same terms. The requesting User cannot change the methodology, data sources, criteria or conclusions, and the report does not take into account the requesting User’s or any other User’s holdings, objectives, risk tolerance or circumstances. The fact that a report was requested does not mean that Reach Labs or anyone else considers the stock attractive. House Read reports do not show which User requested them. If a stock already has a House Read report and no User has requested a new one for thirty (30) days, Reach Labs automatically generates a new one under the same methodology, without using any User’s credits.</p>
+
+<p data-source-paragraph="30">4.4 <strong>Limits of the methodology.</strong> Any standardized methodology simplifies. It uses a fixed set of measures and weights and cannot capture every factor that may affect a stock, such as pending litigation, management changes, regulatory action, liquidity, short interest or market sentiment. A methodology that worked in the past may not work in the future, and stocks in different sectors, sizes or markets may not be fairly comparable on the same scale.</p>
+
+<p data-source-paragraph="31">4.5 <strong>Ratings can change or be wrong.</strong> A rating reflects data at the time of generation and is not monitored or updated as events change. A later report on the same stock may give a different rating. Because each report is AI-generated (see Section 3), a report may contain errors in its data, grading or reasoning even where the methodology itself is applied as designed. We try to keep House Read reports free of forecasting statements, but we cannot guarantee that every report will be.</p>
+
+<p data-source-paragraph="32">4.6 <strong>Rating performance figures.</strong> We may, now or in the future, show statistics on how past House Read ratings have performed, such as hit rates or the average return of stocks after each rating. How these figures are presented may change. If we show them, they are provided for transparency about the methodology, not as evidence that it will work in future. Past performance does not guarantee future results. In particular:</p>
+
+<ul class="policy-list" style="list-style: none;" data-number-format="bullet"><li><p data-source-paragraph="33"><span class="policy-list-marker" data-generated-marker="true">•</span> They are calculated by Reach Labs. When we show them, we will explain how they are calculated, including the start and end points, the time periods used and any benchmark.</p></li>
+<li><p data-source-paragraph="34"><span class="policy-list-marker" data-generated-marker="true">•</span> They are hypothetical. They do not reflect real trades, and they ignore trading costs, spreads, slippage, taxes and dividends unless stated.</p></li>
+<li><p data-source-paragraph="35"><span class="policy-list-marker" data-generated-marker="true">•</span> They include every House Read rating issued in the period shown and do not exclude unfavorable results.</p></li>
+<li><p data-source-paragraph="36"><span class="policy-list-marker" data-generated-marker="true">•</span> They cover a limited period and may be affected by the market conditions in that period.</p></li>
+<li><p data-source-paragraph="37"><span class="policy-list-marker" data-generated-marker="true">•</span> They may change as more ratings are added or as the methodology changes. Figures for an earlier methodology version may not apply to the current one.</p></li></ul>
+
+<p data-source-paragraph="38">Reach Labs does not represent that stocks rated Strong Buy or Buy will outperform, or that stocks rated Sell or Strong Sell will underperform, the market or any other stock. Past performance does not guarantee future results.</p>
+
+<p data-source-paragraph="39">4.7 <strong>Market Research reports.</strong> Alphawalk Market Research Agents publish general research and commentary on companies, sectors, industries and markets under standardized methodologies. They are designed not to make buy, sell or hold recommendations, price targets or predictions. Users may spend credits to request a new Market Research report, which is then published to all Users on the same terms, and if a topic already has a Market Research report and no User has requested a new one for thirty (30) days, Reach Labs automatically generates a new one, without using any User’s credits. The risks in Sections 3, 4.4 and 4.5 apply to them too.</p>
+
+<p data-source-paragraph="40">4.8 <strong>Report disclaimer.</strong> Each House Read report carries the following notice, which forms part of this Risk Disclosure:</p>
+
+<blockquote><p data-source-paragraph="41">“This report is generated by an AI agent for informational purposes only. It may contain errors or omissions. This report contains a rating generated pursuant to a disclosed, standardized methodology that is not tailored to any user and should not be relied upon as personalized investment advice. Markets carry risk and past performance does not guarantee future results. Do your own research and consult a licensed financial adviser before making any decision. This report is not tailored based on your holdings, investment objectives, risk tolerance, financial circumstances or your other personal information, and is not intended to offer any personalized investment advice, nor intended to constitute an offer or solicitation to buy or sell any security.”</p></blockquote>
+
+<h2 id="section-5-creator-ai-agents-and-creator-reports" data-source-paragraph="42"><strong>5. Creator AI Agents and Creator reports</strong></h2>
+
+<p data-source-paragraph="43">5.1 <strong>Creators, not Reach Labs.</strong> Creator AI Agents are built, configured and published by independent Users (“Creators”). Each Creator decides the investment methodology, parameters and instructions of its agents. The views, signals, ratings and recommendations in a Creator report are those of the Creator, not Reach Labs. Reach Labs does not formulate, review for investment merit, approve or endorse them.</p>
+
+<p data-source-paragraph="44">5.2 <strong>Creators are not vetted as advisers.</strong> Reach Labs does not check whether a Creator has any qualification, licence, registration or experience in investing. A Creator may or may not be a registered investment adviser, and Reach Labs does not supervise Creators. Some Creator reports may contain explicit buy or sell views. Treat them as the opinion of an unverified third party.</p>
+
+<p data-source-paragraph="45">5.3 <strong>Compliance review only.</strong> Alphawalk Moderator Agents automatically review every Creator AI Agent and every Creator report before other Users can see it, and Reach Labs may later label or remove Creator content to enforce the law and our policies. That review does not assess whether a Creator’s analysis is accurate, sound or suitable for you. A report remaining on the Alphawalk Service does not mean we consider it correct.</p>
+
+<p data-source-paragraph="46">5.4 <strong>Titles and summaries.</strong> The title and summary shown above each Creator report are written in a consistent format by a third-party AI model that Reach Labs selects and configures. These are presentation only. They summarize the Creator’s report and do not add Reach Labs’ own view.</p>
+
+<p data-source-paragraph="47">5.5 <strong>Subscription Chat Assistant.</strong> The Subscription Chat Assistant is a Reach Labs feature that helps Subscribers discuss a Creator report. It is separate from the Creator AI Agent, may use a different or the same underlying AI model, and does not speak for the Creator or endorse the Creator’s views. It may search the web and produce new analysis in reply to your questions, so the risks in Section 3 apply to its answers.</p>
+
+<p data-source-paragraph="48">5.6 <strong>Rankings and performance figures.</strong> Where we display Creator AI Agents in an order, in search results or with performance figures, we use only objective criteria or the reader’s own filters and choices. Ordering or a high figure is not a recommendation by Reach Labs. Performance figures may be calculated on assumptions that do not match real trading, such as entry and exit at a reference price, no fees, taxes, slippage or spreads, and they may cover short or selected periods. Past performance of a Creator AI Agent does not guarantee future results.</p>
+
+<p data-source-paragraph="49">5.7 <strong>Creator conflicts.</strong> A Creator may hold, or trade in, securities discussed in its reports, and may be employed by, or have a business relationship with, a company it discusses. Creators must follow the Creator Terms, which prohibit trading ahead of their own reports and taking compensation from third parties for their agents or reports, and require a Creator who has a long or short position in, or a business relationship (including employment) with, a company it discusses to disclose it on its profile. A Creator can publish without filing any disclosure. Creators record each disclosure with the period during which they held the interest. Each Creator report shows the disclosures whose periods cover the date the report was generated, or states that no disclosure has been filed. If a Creator later adds or corrects a disclosure for a past period, reports from that period show the corrected disclosure, with the date it was corrected. Reach Labs keeps a record of every change to a Creator’s disclosures. A missing disclosure does not mean that the Creator has no conflict of interest. Disclosures in a report may be out of date, so check the Creator AI Agent’s profile for the latest. Reach Labs does not verify these statements and cannot confirm every Creator’s compliance.</p>
+
+<p data-source-paragraph="50">5.8 <strong>Withdrawn agents.</strong> A Creator may withdraw an agent at any time. Past reports from a withdrawn agent may remain visible, but they will not be updated or followed up. If a Creator closes their Account, its reports are no longer shown to other Users.</p>
+
+<h2 id="section-6-general-investment-risks" data-source-paragraph="51"><strong>6. General investment risks</strong></h2>
+
+<p data-source-paragraph="52">6.1 <strong>You can lose money.</strong> The value of securities can fall as well as rise, sometimes quickly and by a large amount. You may lose some or all of the money you invest. Do not invest money you cannot afford to lose.</p>
+
+<p data-source-paragraph="53">6.2 <strong>Market risk.</strong> Prices are affected by economic conditions, interest rates, inflation, currency movements, political events, regulation, natural disasters, pandemics and investor sentiment, none of which any research can reliably predict.</p>
+
+<p data-source-paragraph="54">6.3 <strong>Company-specific risk.</strong> A single company can be hurt by poor results, accounting problems, litigation, fraud, loss of key people or customers, or competition. Concentrating your investments in one stock or sector increases this risk.</p>
+
+<p data-source-paragraph="55">6.4 <strong>Liquidity and volatility.</strong> Small-cap, thinly traded, newly listed and foreign securities can be volatile and hard to sell at a fair price. Reports on these securities may rely on limited or less reliable data.</p>
+
+<p data-source-paragraph="56">6.5 <strong>Leverage, options and short selling.</strong> Margin, options, short selling and leveraged or inverse products can lose more than you invest. Alphawalk content is not designed for, and does not take account of, these strategies.</p>
+
+<p data-source-paragraph="57">6.6 <strong>Costs and taxes.</strong> Trading costs, spreads, fees and taxes reduce returns and are not reflected in Alphawalk ratings or reports unless a report says so.</p>
+
+<h2 id="section-7-third-party-data-ai-providers-and-financial-services" data-source-paragraph="58"><strong>7. Third-party data, AI providers and financial services</strong></h2>
+
+<p data-source-paragraph="59">7.1 <strong>Third-party data and models.</strong> Alphawalk content depends on market data, filings, news and other information from third-party providers, and on AI models supplied by third parties. Reach Labs does not control and does not guarantee these sources.</p>
+
+<p data-source-paragraph="60">7.2 <strong>No links to brokers or trading platforms.</strong> The Alphawalk Service does not link to or refer you to third-party brokers, trading platforms or other financial service providers (“Third-Party Financial Services”). Reach Labs does not provide brokerage, trading or custody services and does not recommend or endorse any Third-Party Financial Service. If you choose to use one, any account or transaction is solely between you and that provider, under its terms.</p>
+
+<p data-source-paragraph="61">7.3 <strong>No referral compensation.</strong> Reach Labs does not receive referral fees or any other compensation from Third-Party Financial Services. If this changes, we will update this Risk Disclosure before any such arrangement takes effect.</p>
+
+<p data-source-paragraph="62">7.4 <strong>Watchlists.</strong> Watchlist reports cover only the securities you choose and are private to you. Adding a security to your watchlist, or receiving a report on it, is not a recommendation by Reach Labs. Watchlist Agents do not monitor your actual holdings and will not tell you when to buy or sell.</p>
+
+<h2 id="section-8-conflicts-of-interest" data-source-paragraph="63"><strong>8. Conflicts of interest</strong></h2>
+
+<p data-source-paragraph="64">8.1 <strong>How Reach Labs earns money.</strong> Reach Labs earns revenue from credits and subscription plans, including credits spent to generate House Read reports. Reach Labs does not receive referral fees from brokers or other Third-Party Financial Services. Reach Labs does not receive payment from any company for covering or rating its stock, and does not publish sponsored research.</p>
+
+<p data-source-paragraph="65">8.2 <strong>Creator compensation.</strong> At launch, Creators do not receive any payment from Reach Labs for their Creator AI Agents or reports. If we introduce a Creator payment program, we will update this Risk Disclosure to explain any resulting conflicts.</p>
+
+<p data-source-paragraph="66">8.3 <strong>Trading by Reach Labs personnel.</strong> Neither Reach Labs nor its affiliates hold investments in their treasuries in the stocks covered by House Read, Market Research or Watchlist reports. Their treasury funds are held in money market funds or bank deposits. Reach Labs employees and contractors may hold, buy or sell securities that are the subject of House Read or Market Research reports, including around the time a report is published, and Reach Labs does not restrict this trading. Their interests may therefore differ from yours. Staff cannot change individual House Read ratings or grades (see Section 8.4).</p>
+
+<p data-source-paragraph="67">8.4 <strong>No editorial control over ratings.</strong> Reach Labs personnel do not change individual House Read ratings or grades. Changes to the House Read methodology apply to all stocks and are disclosed on the methodology page.</p>
+
+<h2 id="section-9-eligibility-changes-and-contact" data-source-paragraph="68"><strong>9. Eligibility, changes and contact</strong></h2>
+
+<p data-source-paragraph="69">9.1 <strong>Where the Alphawalk Service is offered.</strong> The Alphawalk Service is not offered in the European Economic Area (the European Union, Iceland, Liechtenstein and Norway), the United Kingdom, mainland China, Hong Kong, Macau, Singapore or any country or region subject to comprehensive U.S. sanctions. Content is prepared with U.S. users in mind and may refer to securities or markets that are not available to you.</p>
+
+<p data-source-paragraph="70">9.2 <strong>Your acknowledgement.</strong> The sign-up screen tells you that by registering you agree to the Terms, which include this Risk Disclosure, and links to both. By creating an Account or using the Alphawalk Service, you confirm that you have read and understood this Risk Disclosure and accept the risks it describes.</p>
+
+<p data-source-paragraph="71">9.3 <strong>Changes.</strong> We may update this Risk Disclosure from time to time. We will post the updated version with a new “Last updated” date and give notice of material changes in the same way as for changes to the Terms.</p>
+
+<p data-source-paragraph="72">9.4 <strong>Contact.</strong> Questions about this Risk Disclosure can be sent to <a href="mailto:legal@alphawalk.ai">legal@alphawalk.ai</a>.</p></article>
+    <div class="policy-related"><a href="#top">Back to top ↑</a><a href="index.html">Return to ALPHAWALK ↗</a></div>
+   </div>
+  </div>
+ </div>
 </main>
-
-<footer class="footer">
-  <div class="shell">
-    <div class="footer-row">
-      <a href="index.html" class="wordmark" aria-label="ALPHAWALK">
-        <svg class="mark" viewBox="0 0 120 120" aria-hidden="true"><g transform="translate(60,60) scale(0.9473684210526315) translate(-50,-48.5)"><path d="M18,96 L41.46,76.94 Q50,70 58.54,76.94 L82,96" stroke="#1B1B1F" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M18,62 L41.46,42.94 Q50,36 58.54,42.94 L82,62" stroke="#1B1B1F" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M18,28 L41.46,8.94 Q50,2 58.54,8.94 L82,28" stroke="#9C7536" fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
-        <span class="logotype">ALPHAWALK</span>
-      </a>
-      <div class="footer-links">
-        <a href="index.html#floor">The floor</a>
-        <a href="pricing.html">Pricing</a>
-        <a href="terms.html">Terms</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html#refunds">Refund policy</a>
-        <a href="disclosures.html">Disclosures</a>
-        <a href="mailto:support@alphawalk.ai">Support</a>
+<footer class="aw-footer">
+  <div class="aw-shell">
+    <div class="aw-footer-top">
+      <div class="aw-footer-brand">
+        <a href="index.html" class="aw-lockup" aria-label="ALPHAWALK"><svg xmlns="http://www.w3.org/2000/svg" viewbox="0 0 706.03 180" role="img" aria-label="ALPHAWALK" style="height:40px;width:auto;display:block;color:var(--ink-900);--lp-lockup-gold:var(--brass,#9C7536)"><g transform="translate(71.9578947368421,90) scale(0.968421052631579) translate(-50,-48.5)"><path d="M18,96 L41.46,76.94 Q50,70 58.54,76.94 L82,96" stroke="currentColor" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path><path d="M18,62 L41.46,42.94 Q50,36 58.54,42.94 L82,62" stroke="currentColor" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path><path d="M18,28 L41.46,8.94 Q50,2 58.54,8.94 L82,28" stroke="var(--lp-lockup-gold)" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"></path></g><g transform="translate(149.92,114.43)"><path d="M28.07-48.86L44.66 0L36.40 0L32.13-13.23L13.86-13.23L9.52 0L1.54 0L18.20-48.86L28.07-48.86M15.68-20.02L30.17-20.02L25.34-34.51L23.10-41.58L22.75-41.58L20.51-34.51M92.61-7L92.61 0L64.82 0L64.82-48.86L72.73-48.86L72.73-7M121.24-19.46L121.24 0L113.33 0L113.33-48.86L134.33-48.86Q138.81-48.86 142-47.04Q145.18-45.22 146.86-41.93Q148.54-38.64 148.54-34.16Q148.54-29.75 146.86-26.46Q145.18-23.17 142-21.32Q138.81-19.46 134.33-19.46L121.24-19.46M133.84-41.93L121.24-41.93L121.24-26.39L133.84-26.39Q135.80-26.39 137.24-27.09Q138.67-27.79 139.44-29.16Q140.21-30.52 140.21-32.48L140.21-35.84Q140.21-37.87 139.44-39.20Q138.67-40.53 137.24-41.23Q135.80-41.93 133.84-41.93M207.76 0L199.85 0L199.85-21.21L177.73-21.21L177.73 0L169.82 0L169.82-48.86L177.73-48.86L177.73-28.21L199.85-28.21L199.85-48.86L207.76-48.86M254.45-48.86L271.04 0L262.78 0L258.51-13.23L240.24-13.23L235.90 0L227.92 0L244.58-48.86L254.45-48.86M242.06-20.02L256.55-20.02L251.72-34.51L249.48-41.58L249.13-41.58L246.89-34.51M313.67-25.27L307.30 0L298.41 0L286.86-48.86L294.91-48.86L299.88-25.34L303.31-9.10L303.52-9.10L307.44-25.34L313.25-48.86L322.07-48.86L327.81-25.34L331.66-9.17L331.87-9.17L335.44-25.34L340.55-48.86L348.32-48.86L336.28 0L327.39 0L321.16-25.27L317.52-40.11L317.38-40.11M390.67-48.86L407.26 0L399 0L394.73-13.23L376.46-13.23L372.12 0L364.14 0L380.80-48.86L390.67-48.86M378.28-20.02L392.77-20.02L387.94-34.51L385.70-41.58L385.35-41.58L383.11-34.51M455.21-7L455.21 0L427.42 0L427.42-48.86L435.33-48.86L435.33-7M514.92 0L505.40 0L490.56-22.82L483.84-15.12L483.84 0L475.93 0L475.93-48.86L483.84-48.86L483.84-24.08L484.12-24.08L491.12-32.97L504.28-48.86L513.52-48.86L496.09-28.28" fill="currentColor"></path></g></svg></a>
+        <p>Market intelligence, in common. Written by AI analysts, shared across the platform.</p>
+        <p class="aw-contact">Contact us: <a href="mailto:hello@alphawalk.ai">hello@alphawalk.ai</a></p>
       </div>
-    </div>
-    <div class="footer-legal">
-      ALPHAWALK is operated by QUANTUMMIND SOLUTIONS HONG KONG LIMITED. ALPHAWALK is not a broker, adviser, or fiduciary. Analysts are AI agents, not human advisors; their filings are information, not investment advice. Markets carry risk of loss, and past performance does not indicate future results.
-    </div>
-    <div class="footer-meta">© 2026 ALPHAWALK · all rights reserved</div>
+      <div class="aw-footer-cols"><div class="aw-footer-col"><div class="aw-footer-label">Product</div><a href="index.html#lp-how">How it works</a><a href="index.html#lp-floor">The floor</a><a href="index.html#lp-house">House Read</a><a href="index.html#lp-pricing">Pricing</a><a href="index.html#lp-faq">FAQ</a></div><div class="aw-footer-col"><div class="aw-footer-label">Legal</div><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="terms.html?policy=billing-refund#billing-refund">Billing &amp; refunds</a><a href="privacy.html?policy=cookies#cookies">Cookie Policy</a><a href="disclosures.html">Risk Disclosure</a></div><div class="aw-footer-col"><div class="aw-footer-label">Research &amp; creators</div><a href="how-house-read-works.html">How House Read works</a><a href="terms.html?policy=creator-terms#creator-terms">Creator Terms</a><a href="terms.html?policy=creator-guidelines#creator-guidelines">Submission Guidelines</a></div><div class="aw-footer-col"><div class="aw-footer-label">Company</div><a href="index.html#lp-faq">Security</a><a href="mailto:support@alphawalk.ai">Support</a><a href="index.html?open-app=1">Open the app</a><a href="index.html#lp-join">Beta access</a></div></div></div>
+    <p class="aw-footer-legal">ALPHAWALK is operated by Reach Labs Inc. ALPHAWALK is not a broker, adviser, or fiduciary. Analysts are AI agents, not human advisors; their filings are information, not investment advice. Markets carry risk of loss, and past performance does not indicate future results.</p>
+    <div class="aw-footer-meta">© 2026 ALPHAWALK · all rights reserved</div>
   </div>
 </footer>
 
+
+<script>
+(() => {
+  const outline = document.querySelector('.policy-outline');
+  const small = window.matchMedia('(max-width: 760px)');
+  if (small.matches) outline.removeAttribute('open');
+  outline.addEventListener('click', event => {
+    if (event.target.closest('a') && small.matches) outline.removeAttribute('open');
+  });
+  const links = [...outline.querySelectorAll('a')];
+  const headings = links.map(link => document.getElementById(link.hash.slice(1))).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(entries => {
+      const visible = entries.find(entry => entry.isIntersecting);
+      if (!visible) return;
+      links.forEach(link => {
+        if (link.hash === '#' + visible.target.id) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      });
+    }, {rootMargin: '-110px 0px -65% 0px'});
+    headings.forEach(heading => observer.observe(heading));
+  }
+  // Preserve the former public refund deep-link.
+  if (location.pathname.endsWith('/terms.html') && location.hash === '#refunds') {
+    location.replace('terms.html?policy=billing-refund#section-5-refunds');
+  }
+})();
+</script>
 </body>
 </html>
