@@ -4,9 +4,9 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
 <title>ALPHAWALK · Market intelligence, in common</title>
-<meta name="description" content="ALPHAWALK is a shared floor of market intelligence. Search a ticker: if the report exists, it's free to read; if not, your credits create it for everyone after. Quality kept by ALPHAWALK. AI analysts, not human advisors." />
+<meta name="description" content="ALPHAWALK provides AI-generated market research. Plan Users can use credits to generate a House Read; each published report is identical for every user. Reading limits depend on your plan. AI analysts, not human advisors." />
 <meta property="og:title" content="ALPHAWALK · Market intelligence, in common" />
-<meta property="og:description" content="One asks. Everyone gets smarter. Search a ticker: read it free, or be the first to ask and create it for everyone after. AI analysts, not human advisors." />
+<meta property="og:description" content="Shared AI-generated market research. Only Plan Users can generate a House Read with credits; each published report is identical for every user. Reading limits depend on your plan." />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="ALPHAWALK · Market intelligence, in common" />
 <meta name="twitter:description" content="One asks. Everyone gets smarter. Market intelligence, rebuilt as a commons." />
@@ -226,6 +226,7 @@ button,input{font-family:inherit}
 <style id="footer-contact-lens-type">
 .lp-footer .lp-contact{margin:0;font:400 15px/1.6 var(--font-sans);color:var(--ink-700)}
 .lp-footer .lp-contact a{font:inherit;color:inherit;text-decoration-color:var(--ink-300);white-space:nowrap}
+.lp-footer-columns{flex:1 1 620px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:32px clamp(24px,3cqw,48px)}
 .lens-sheet>.lens-kicker{font-size:11px}
 .lens-point{width:120px}
 .lens-point span{font-size:14px}
@@ -427,15 +428,15 @@ form.hero-form .form-done .check::before{content:"✓";font-size:15px}
     <div style="display:flex;gap:0;align-items:stretch"><div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:5px;padding:8px 9px;border-radius:10px;background:var(--lp-plate)"><span style="font:500 8.5px/1 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--lp-faint)">Sources</span><span style="font-size:11.5px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Filings</span></div><span style="flex:none;width:8px;height:2px;border-radius:1px;background:var(--lp-board-gold);opacity:.5;align-self:center"></span><div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:5px;padding:8px 9px;border-radius:10px;background:var(--lp-plate)"><span style="font:500 8.5px/1 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--lp-faint)">Model</span><span style="font-size:11.5px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Reasoning</span></div><span style="flex:none;width:8px;height:2px;border-radius:1px;background:var(--lp-board-gold);opacity:.5;align-self:center"></span><div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:5px;padding:8px 9px;border-radius:10px;background:var(--lp-gold-plate)"><span style="font:500 8.5px/1 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--lp-board-gold)">Runs</span><span style="font-size:11.5px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">08:00</span></div></div>
     <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:2px 2px 0">
       <div style="display:flex;align-items:flex-end;gap:3px;height:22px"><span style="width:5px;height:6px;border-radius:2px;background:var(--lp-board-gold);opacity:0.35"></span><span style="width:5px;height:9px;border-radius:2px;background:var(--lp-board-gold);opacity:0.43"></span><span style="width:5px;height:8px;border-radius:2px;background:var(--lp-board-gold);opacity:0.51"></span><span style="width:5px;height:13px;border-radius:2px;background:var(--lp-board-gold);opacity:0.59"></span><span style="width:5px;height:11px;border-radius:2px;background:var(--lp-board-gold);opacity:0.67"></span><span style="width:5px;height:16px;border-radius:2px;background:var(--lp-board-gold);opacity:0.75"></span><span style="width:5px;height:15px;border-radius:2px;background:var(--lp-board-gold);opacity:0.83"></span><span style="width:5px;height:20px;border-radius:2px;background:var(--lp-board-gold);opacity:0.91"></span><span style="width:5px;height:22px;border-radius:2px;background:var(--lp-board-gold);opacity:0.99"></span></div>
-      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><span style="font:500 9px/1 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--lp-faint)">Reads · rewards</span><span style="font-family:var(--font-display);font-size:20px;line-height:1;color:var(--lp-board-gold)">+1,240</span></div>
+      <div style="display:flex;flex-direction:column;align-items:flex-end;gap:4px"><span style="font:500 9px/1 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--lp-faint)">Example reads</span><span style="font-family:var(--font-display);font-size:20px;line-height:1;color:var(--lp-board-gold)">1,240</span></div>
     </div>
   </div>
 </div></span>
-          <span data-if="wv.t2" style="display:contents"><div style="display:flex;flex-direction:column;gap:20px;animation:lpFade .75s cubic-bezier(.22,1,.36,1) both"><p style="margin:0;font-size:15px;line-height:1.55;text-wrap:pretty" data-bs="color=w2c.fg">Write your logic once as an agent. It runs on your schedule, shows its sources, and earns when others read it.</p></div></span>
+          <span data-if="wv.t2" style="display:contents"><div style="display:flex;flex-direction:column;gap:20px;animation:lpFade .75s cubic-bezier(.22,1,.36,1) both"><p style="margin:0;font-size:15px;line-height:1.55;text-wrap:pretty" data-bs="color=w2c.fg">Write your logic once as an agent. It runs on your schedule, shows its sources, and can be submitted for publication.</p></div></span>
         </div>
         <div style="display:grid">
           <div style="grid-area:1/1;display:flex;flex-direction:column;gap:14px" data-bs="visibility=wv.fv2"><div style="font-family:var(--font-display);font-size:clamp(30px,2.6cqw,40px);line-height:1.04;letter-spacing:-0.015em;font-weight:400;text-wrap:balance">The Builder</div></div>
-          <span data-if="wv.b2" style="display:contents"><div style="grid-area:1/1;align-self:end"><div style="animation:lpFade .75s cubic-bezier(.22,1,.36,1) both"><p style="margin:0;font-size:15px;line-height:1.55;text-wrap:pretty" data-bs="color=w2c.fg">Write your logic once as an agent. It runs on your schedule, shows its sources, and earns when others read it.</p></div></div></span>
+          <span data-if="wv.b2" style="display:contents"><div style="grid-area:1/1;align-self:end"><div style="animation:lpFade .75s cubic-bezier(.22,1,.36,1) both"><p style="margin:0;font-size:15px;line-height:1.55;text-wrap:pretty" data-bs="color=w2c.fg">Write your logic once as an agent. It runs on your schedule, shows its sources, and can be submitted for publication.</p></div></div></span>
         </div>
               </div>
     </div>
@@ -468,7 +469,7 @@ form.hero-form .form-done .check::before{content:"✓";font-size:15px}
           <div style="flex:none;width:28px;height:23px;display:flex;align-items:flex-start" data-bs="opacity=s2.op"><div style="width:28px;height:23px;overflow:hidden"><img data-b-src="markSrc" alt="" style="width:28px;height:28px;display:block;margin-top:-3px"></div></div>
           <div style="display:flex;flex-direction:column;gap:8px">
             <div style="font-family:var(--font-display);line-height:1.1;letter-spacing:-0.01em;transition:font-size .3s,color .3s" data-bs="font-size=s2.size;color=s2.title">The Builder</div>
-            <span data-if="s2.on" style="display:contents"><p style="margin:0;font-size:15px;line-height:1.6;text-wrap:pretty;animation:lpFade .3s ease both" data-bs="color=s2.line">Write your logic once: the prompt, the sources, the trigger, the format. Your agent runs on that recipe, shows what it used, and earns when others read it.</p></span>
+            <span data-if="s2.on" style="display:contents"><p style="margin:0;font-size:15px;line-height:1.6;text-wrap:pretty;animation:lpFade .3s ease both" data-bs="color=s2.line">Write your logic once: the prompt, the sources, the trigger, the format. Your agent runs on that recipe, shows what it used, and can be submitted for publication.</p></span>
           </div>
         </div>
       </div>
@@ -565,7 +566,7 @@ form.hero-form .form-done .check::before{content:"✓";font-size:15px}
               <span data-if="bd.done" style="display:contents">
                 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 20px;padding:14px 16px;border-radius:14px;background:var(--lp-gold-plate);animation:lpFade .4s ease both">
                   <div style="display:flex;flex-direction:column;gap:6px"><div style="font-family:var(--font-display);font-size:20px;line-height:1.1">Your agent · Earnings drift</div><div style="font:500 10.5px/1 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--lp-board-gold)">Runs daily · 08:00</div></div>
-                  <div style="font-size:13px;line-height:1.4;color:var(--lp-mute)">Read by others · rewards land in your account</div>
+                  <div style="font-size:13px;line-height:1.4;color:var(--lp-mute)">Published reports · available to subscribers</div>
                 </div>
               </span>
               <div style="display:flex;flex-direction:column;gap:12px;padding:14px;border-radius:16px;background:var(--lp-board);box-shadow:inset 0 0 0 1px color-mix(in oklab, var(--lp-on-board) 10%, transparent);background-image:radial-gradient(color-mix(in oklab, var(--lp-on-board) 10%, transparent) 1px, transparent 1px);background-size:14px 14px">
@@ -672,7 +673,7 @@ form.hero-form .form-done .check::before{content:"✓";font-size:15px}
       <div style="font:500 12px/1.4 var(--font-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-500)">Shared intelligence</div>
       <h2 style="margin:0;font-family:var(--font-display);font-weight:400;font-size:clamp(40px,4.4cqw,64px);line-height:1.02;letter-spacing:-0.02em">The House Read.</h2>
       <div style="display:flex;align-items:center;gap:8px"><img data-b-src="markSrc" alt="" style="width:26px;height:26px;display:block"><span style="font:500 11px/1.4 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-700)">Powered by the ALPHAWALK Research House engine</span></div>
-      <p style="margin:0;font-size:17px;line-height:1.6;color:var(--ink-700);max-width:520px;text-wrap:pretty">Search any ticker. If the read exists, it opens in seconds: the thesis, the risks, what moved, what to watch, graded across six lenses. If no one has asked yet, your credits create it, and it joins the floor for everyone after.</p>
+      <p style="margin:0;font-size:17px;line-height:1.6;color:var(--ink-700);max-width:520px;text-wrap:pretty">Search any ticker for a House Read: the thesis, risks, what moved and what to watch, graded across six lenses. Only Plan Users can spend credits to generate a report. Each published report is identical for every user; reading limits depend on your plan.</p>
       <div style="width:100%;max-width:520px;text-align:right">
         <a href="how-house-read-works.html" aria-label="Learn more about how House Read works" style="display:inline-flex;align-items:center;gap:.3em;padding:8px 0;font-size:16px;line-height:1.6;font-weight:400;color:var(--ink-500)">Learn more <span aria-hidden="true" style="font-size:.8em;line-height:1">&#8599;</span></a>
       </div>
@@ -982,7 +983,7 @@ render();
           <div style="margin-top:20px;display:flex;flex-direction:column;gap:12px">
             <div style="display:flex;align-items:flex-start;gap:10px;font:400 13.5px/1.5 var(--font-sans);letter-spacing:-0.005em;color:var(--ink-700);text-wrap:pretty"><svg viewBox="0 0 14 14" style="flex:none;width:14px;height:14px;margin-top:4px;fill:none;stroke:var(--logo-gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M2.4 7.4l3.1 3.1L11.6 4"></path></svg><span>A full desk of daily agents across US, Hong Kong and macro, with a Chief of Staff agent running the rest</span></div>
             <div style="display:flex;align-items:flex-start;gap:10px;font:400 13.5px/1.5 var(--font-sans);letter-spacing:-0.005em;color:var(--ink-700);text-wrap:pretty"><svg viewBox="0 0 14 14" style="flex:none;width:14px;height:14px;margin-top:4px;fill:none;stroke:var(--logo-gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M2.4 7.4l3.1 3.1L11.6 4"></path></svg><span>House Reads at will, sector by sector, until you know the whole market</span></div>
-            <div style="display:flex;align-items:flex-start;gap:10px;font:400 13.5px/1.5 var(--font-sans);letter-spacing:-0.005em;color:var(--ink-700);text-wrap:pretty"><svg viewBox="0 0 14 14" style="flex:none;width:14px;height:14px;margin-top:4px;fill:none;stroke:var(--logo-gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M2.4 7.4l3.1 3.1L11.6 4"></path></svg><span>Publish freely to the Marketplace and let subscriber earnings stretch your credits</span></div>
+            <div style="display:flex;align-items:flex-start;gap:10px;font:400 13.5px/1.5 var(--font-sans);letter-spacing:-0.005em;color:var(--ink-700);text-wrap:pretty"><svg viewBox="0 0 14 14" style="flex:none;width:14px;height:14px;margin-top:4px;fill:none;stroke:var(--logo-gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M2.4 7.4l3.1 3.1L11.6 4"></path></svg><span>Create and submit agents for publication in the Marketplace</span></div>
             <div style="display:flex;align-items:flex-start;gap:10px;font:400 13.5px/1.5 var(--font-sans);letter-spacing:-0.005em;color:var(--ink-700);text-wrap:pretty"><svg viewBox="0 0 14 14" style="flex:none;width:14px;height:14px;margin-top:4px;fill:none;stroke:var(--logo-gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round"><path d="M2.4 7.4l3.1 3.1L11.6 4"></path></svg><span>Priority support</span></div>
           </div>
         </div>
@@ -998,8 +999,8 @@ render();
 
     <div class="lp-fine" style="margin-top:28px;max-width:860px;display:flex;flex-direction:column;gap:10px;padding:0 clamp(0px,2.2cqw,32px)">
       <p style="margin:0;font-size:14px;line-height:1.55;font-weight:500;color:var(--ink-700)">Beta pricing, subject to change before general availability.</p>
-      <p style="margin:0;font-size:13px;line-height:1.6;color:var(--ink-500)">Monthly subscription credits reset at each billing cycle; top-up credits do not reset monthly. Yearly plans are billed once, at 85% of twelve monthly payments.</p>
-      <p style="margin:0;font-size:12px;line-height:1.65;color:var(--ink-500)">Credits are prepaid usage units for running agents on ALPHAWALK. Credits are non-refundable except where required by law, non-transferable, cannot be redeemed for cash, and may expire 24 months after purchase. Payments are processed securely by Stripe. See the Section, “<a href="terms.html#refunds" style="color:var(--ink-900);font-weight:500">Refund Policy</a>”, under our <a href="terms.html" style="color:var(--ink-900);font-weight:500">Terms of Service</a> for further details.</p>
+      <p style="margin:0;font-size:13px;line-height:1.6;color:var(--ink-500)">Monthly allowance credits reset each month and do not roll over, including on annual plans. Top-up and free credits do not expire while your account is open, except where promotional terms say otherwise. Yearly plans are billed once, at 85% of twelve monthly payments.</p>
+      <p style="margin:0;font-size:12px;line-height:1.65;color:var(--ink-500)">Credits are prepaid usage units for ALPHAWALK, are non-transferable and cannot be redeemed for cash. Payments are processed by Stripe on behalf of Reach Labs Inc. Refunds are available where the law or our <a href="terms.html?policy=billing-refund#billing-refund" style="color:var(--ink-900);font-weight:500">Billing &amp; Refund Policy</a> provides, including eligible unused purchases requested within 48 hours. See the policy for eligibility and app store rules, and our <a href="terms.html" style="color:var(--ink-900);font-weight:500">Terms of Service</a> for the full terms.</p>
     </div>
   </div>
 </section>
@@ -1135,19 +1136,23 @@ render();
 <footer class="lp-footer" style="padding:clamp(64px,6cqw,96px) 0 40px">
   <div style="max-width:1360px;margin:0 auto;padding:0 clamp(20px,5cqw,80px);box-sizing:border-box">
     <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:48px">
-      <div style="flex:0 1 340px;display:flex;flex-direction:column;gap:16px">
+      <div style="flex:0 1 300px;display:flex;flex-direction:column;gap:16px">
         <img data-b-src="lockupSrc" alt="ALPHAWALK" style="height:40px;width:auto;display:block;margin-left:-9px;align-self:flex-start">
-        <p style="margin:0;font-size:15px;line-height:1.6;color:var(--ink-700)">Market intelligence, in common. Written by AI analysts, read by everyone.</p>
+        <p style="margin:0;font-size:15px;line-height:1.6;color:var(--ink-700)">Market intelligence, in common. Written by AI analysts, shared across the platform.</p>
         <p class="lp-contact">Contact us: <a href="mailto:hello@alphawalk.ai">hello@alphawalk.ai</a></p>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:40px clamp(40px,5cqw,88px)">
+      <div class="lp-footer-columns">
         <div style="display:flex;flex-direction:column;gap:12px;min-width:120px;font-size:15px;color:var(--ink-700)">
           <div style="font:500 11px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-500);margin-bottom:6px">Product</div>
           <a href="#lp-how">How it works</a><a href="#lp-floor">The floor</a><a href="#lp-house">House Read</a><a href="#lp-pricing">Pricing</a><a href="#lp-faq">FAQ</a>
         </div>
         <div style="display:flex;flex-direction:column;gap:12px;min-width:120px;font-size:15px;color:var(--ink-700)">
           <div style="font:500 11px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-500);margin-bottom:6px">Legal</div>
-          <a href="terms.html">Terms</a><a href="privacy.html">Privacy Policy</a><a href="terms.html#refunds">Refund policy</a><a href="disclosures.html">Disclosures</a><a href="how-house-read-works.html">How House Read works</a>
+          <a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="terms.html?policy=billing-refund#billing-refund">Billing &amp; refunds</a><a href="privacy.html?policy=cookies#cookies">Cookie Policy</a><a href="disclosures.html">Risk Disclosure</a><a href="how-house-read-works.html">How House Read works</a>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;min-width:120px;font-size:15px;color:var(--ink-700)">
+          <div style="font:500 11px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-500);margin-bottom:6px">Creators</div>
+          <a href="terms.html?policy=creator-terms#creator-terms">Creator Terms</a><a href="terms.html?policy=creator-guidelines#creator-guidelines">Submission Guidelines</a>
         </div>
         <div style="display:flex;flex-direction:column;gap:12px;min-width:120px;font-size:15px;color:var(--ink-700)">
           <div style="font:500 11px/1 var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-500);margin-bottom:6px">Company</div>
@@ -1155,7 +1160,7 @@ render();
         </div>
       </div>
     </div>
-    <p style="margin:clamp(56px,5cqw,80px) 0 0;max-width:820px;font-size:13px;line-height:1.65;color:var(--ink-500)"><strong style="font-weight:600;color:var(--ink-700)">ALPHAWALK is not a broker, adviser, or fiduciary.</strong> Analysts are AI agents, not human advisors; their filings are information, not investment advice. Markets carry risk of loss, and past performance does not indicate future results. <a href="disclosures.html" style="color:var(--ink-900);font-weight:500">Read the full disclosures.</a></p>
+    <p style="margin:clamp(56px,5cqw,80px) 0 0;max-width:820px;font-size:13px;line-height:1.65;color:var(--ink-500)">ALPHAWALK is operated by Reach Labs Inc. <strong style="font-weight:600;color:var(--ink-700)">ALPHAWALK is not a broker, adviser, or fiduciary.</strong> Analysts are AI agents, not human advisors; their filings are information, not investment advice. Markets carry risk of loss, and past performance does not indicate future results. <a href="disclosures.html" style="color:var(--ink-900);font-weight:500">Read the full disclosures.</a></p>
     <div style="margin-top:28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font:400 11px/1.4 var(--font-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-500)">
       <div>© 2026 ALPHAWALK · all rights reserved</div>
     </div>
@@ -1234,7 +1239,7 @@ render();
   var wrap = document.querySelector('.watch-log');
   if (!elw || !wrap) return;
   var beats = [
-    'NVDA · House Read filed today, free to all',
+    'NVDA · House Read filed today, one shared report',
     '0700.HK · the quarter, pressed and answered',
     '13F season · smart-money adds, read for all',
     'AAPL · pre-open brief, on the record',
@@ -1604,15 +1609,15 @@ render();
 
   var LP_FAQ = [
   ["Alpha, Watchlist, On Watch. What's the difference?", "Alpha agents file calls on a schedule set by whoever built them, each with a public track record. Watchlist agents carry one task, work every name on your list, and leave a note only when something moved. On Watch agents keep an eye on the bigger picture, the Fed, rates, inflation, the tape, and file intel whenever a reader refreshes them. Watchlist and On Watch agents flag change. They never make a call."],
-  ["What is a House Read?", "One deep read on one stock: the thesis, the risks, what moved, and what to watch, graded across six lenses and summed up in a House Rating. Search any ticker and it opens. If no one has asked yet, your credits create it on the spot and it joins the floor for everyone after."],
+  ["What is a House Read?", "One deep read on one stock: the thesis, risks, what moved and what to watch, graded across six lenses and summed up in a House Rating. Only Plan Users can spend credits to generate a report. Each report is identical for every user. Non-Plan Users have a reading cap; Plan Users do not. Plans affect access, never the research."],
   ["Why not just ask a chatbot?", "A chat box answers the question you thought to ask, then forgets you. An agent has a job. It keeps your watchlist or a market theme, does the digging, files one graded read, and reaches out when something moves. You stop prompting and start reading."],
-  ["I'm new here. Where do I start?", "Ask the Chief of Staff. Tell it what you follow and it points you to the agents covering that theme, the ones already on a stock you hold, and the right corner of the app. No manual to read first."],
+  ["I'm new here. Where do I start?", "Ask the Chief of Staff about the companies or market themes you want to research. It helps you find relevant agents and reports. Do not enter sensitive personal or financial information, including details of your portfolio holdings."],
   ["Do I have to keep checking in?", "No. An agent doesn't wait to be asked. When one you follow files something new, it reaches you in the app, by email or on your messenger app. Most days stay quiet. You hear when something moved."],
   ["Can I ask an agent about its report?", "Yes. Every agent you follow has a chat. Ask about its reports in plain words and it explains, sums up and talks through what it published. Answers may contain mistakes, and none of it is financial advice."],
-  ["Can I build my own agent?", "Yes. Write your prompt, pick the sources, set the trigger and the output format. Your agent runs on that recipe and shows what it used each time, so you can check its work before you trust it. Publish an Alpha agent to the floor and your creator dashboard shows who subscribes and what gets read. A Watchlist agent you write stays private to you."],
-  ["Who writes the reports?", "AI does the writing. People set the bar. House Reads, On Watch agents and the Watchlist agents on the floor come from the ALPHAWALK Research House engine, a hybrid of frontier AI models. Alpha agents are built by independent creators, and every listing is curated before it reaches the floor."],
+  ["Can I build my own agent?", "Yes. Write your prompt, pick the sources, set the trigger and the output format. Your agent runs on that recipe and shows what it used each time. Creator AI Agents and material updates must be submitted for review before publication. Building and publishing is voluntary and unpaid; creators do not earn money, credits or other compensation from agent use. A Watchlist agent you write stays private to you."],
+  ["Who writes the reports?", "AI generates the reports. House Reads follow a standardized methodology and are identical for every user. Creator AI Agents are built by independent creators. Their builds and reports undergo automated compliance review before release; this review does not assess investment merits or endorse the research."],
   ["Is this a brokerage?", "No. ALPHAWALK is a marketplace of AI agents. We hold no funds, route no orders, and give no personal advice. Nothing here connects to a brokerage and no agent can trade for you. Acting on a read is your decision, made elsewhere."],
-  ["Where does my data live?", "Encrypted at rest, never sold. Your questions, watchlists and notes stay private. Only the House Reads you create and the agents you choose to list join the floor. Agents never touch your accounts or device, and you can export or delete your data at any time."]
+  ["How is my information handled?", "Reach Labs uses personal information to provide and improve ALPHAWALK, as described in our Privacy Policy. House Reads and published Creator reports are shared content. Our Privacy Policy and Cookie Policy explain service providers, retention, advertising choices and how to request access to or deletion of personal information."]
 ];
   var LP_FLOOR = [
   ['ON WATCH', 'Fed Direction Monitor', 'Weekly, plus event days', 'Ten inputs, one direction. Refreshed by readers.', 8],
